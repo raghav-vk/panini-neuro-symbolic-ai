@@ -1,0 +1,253 @@
+{
+ "reviewers": {},
+ "resolved": {
+  "P-002": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-004": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-005": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-006": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-008": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-009": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-010": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-011": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-012": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-013": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-015": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-016": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-017": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-018": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-019": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-020": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-021": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-022": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-023": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-024": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-025": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-027": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-028": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-030": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-031": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-032": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-033": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-035": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-036": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-037": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-038": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-039": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-040": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-043": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-044": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-045": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-046": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-047": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-048": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-050": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-051": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-052": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-053": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-054": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-055": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-056": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-057": {
+   "votes": {},
+   "status": "no_votes"
+  },
+  "P-059": {
+   "votes": {},
+   "status": "no_votes"
+  }
+ },
+ "expert_queue": [
+  "P-002",
+  "P-004",
+  "P-005",
+  "P-006",
+  "P-008",
+  "P-009",
+  "P-010",
+  "P-011",
+  "P-012",
+  "P-013",
+  "P-015",
+  "P-016",
+  "P-017",
+  "P-018",
+  "P-019",
+  "P-020",
+  "P-021",
+  "P-022",
+  "P-023",
+  "P-024",
+  "P-025",
+  "P-027",
+  "P-028",
+  "P-030",
+  "P-031",
+  "P-032",
+  "P-033",
+  "P-035",
+  "P-036",
+  "P-037",
+  "P-038",
+  "P-039",
+  "P-040",
+  "P-043",
+  "P-044",
+  "P-045",
+  "P-046",
+  "P-047",
+  "P-048",
+  "P-050",
+  "P-051",
+  "P-052",
+  "P-053",
+  "P-054",
+  "P-055",
+  "P-056",
+  "P-057",
+  "P-059"
+ ],
+ "agreement": {
+  "fleiss_kappa_real_items": null,
+  "gwet_ac1_real_items": null,
+  "observed_agreement_real_items": null,
+  "reviewers_with_every_real_item": 0
+ }
+}

@@ -1,0 +1,54 @@
+# Community Review Pilot: Expert Queue
+
+Items the pilot could not settle, or settled as wrong. Transliteration is IAST.
+
+| Item | Fused form | Proposed | Status | Votes | Crowd correction |
+| --- | --- | --- | --- | --- | --- |
+| P-002 | cājñānavatām | ca + ajñānavatām | no_votes |  |  |
+| P-004 | hyaniketāḥ | hi + aniketāḥ | no_votes |  |  |
+| P-005 | tathādhikam | tathā + adhikam | no_votes |  |  |
+| P-006 | cārdrakasya | ca + ārdrakasya | no_votes |  |  |
+| P-008 | codumbaras | ca + udumbaras | no_votes |  |  |
+| P-009 | hyacalaṃ | hi + acalaṃ | no_votes |  |  |
+| P-010 | cānāryasamāsaktāḥ | ca + anāryasamāsaktāḥ | no_votes |  |  |
+| P-011 | tathodgharṣaḥ | tathā + udgharṣaḥ | no_votes |  |  |
+| P-012 | vākrośadainyayoḥ | vā + ākrośadainyayoḥ | no_votes |  |  |
+| P-013 | cāyataṃ | ca + āyataṃ | no_votes |  |  |
+| P-015 | vāprāṇi | vā + aprāṇi | no_votes |  |  |
+| P-016 | sadāghoraṃ | sadā + aghoraṃ | no_votes |  |  |
+| P-017 | tūnmanā | tu + unmanā | no_votes |  |  |
+| P-018 | comā | ca + umā | no_votes |  |  |
+| P-019 | cāṣṭadhātukī | ca + aṣṭadhātukī | no_votes |  |  |
+| P-020 | hyacintyaḥ | hi + acintyaḥ | no_votes |  |  |
+| P-021 | hāryaputra | hā + aryaputra | no_votes |  |  |
+| P-022 | vāpradakṣiṇam | vā + apradakṣiṇam | no_votes |  |  |
+| P-023 | tathākulam | tathā + ākulam | no_votes |  |  |
+| P-024 | cānavasthite | ca + anavasthite | no_votes |  |  |
+| P-025 | cāvapīḍakaḥ | ca + avapīḍakaḥ | no_votes |  |  |
+| P-027 | hyarthavaśena | hi + arthavaśena | no_votes |  |  |
+| P-028 | cerṣyāṃ | ca + īrṣyāṃ | no_votes |  |  |
+| P-030 | hāruṇeya | ha + āruṇeya | no_votes |  |  |
+| P-031 | cānvitā | ca + anvitā | no_votes |  |  |
+| P-032 | ityanubandhāḥ | iti + anubandhāḥ | no_votes |  |  |
+| P-033 | hyagastyasya | hi + agastyasya | no_votes |  |  |
+| P-035 | ityādyarthe | iti + ādyarthe | no_votes |  |  |
+| P-036 | cottareṣām | ca + uttareṣām | no_votes |  |  |
+| P-037 | hyatiyogataḥ | hi + atiyogataḥ | no_votes |  |  |
+| P-038 | cāprakāśāṃś | ca + aprakāśāṃś | no_votes |  |  |
+| P-039 | cātmavidyāṃ | ca + ātmavidyāṃ | no_votes |  |  |
+| P-040 | vānuttamāṃ | vā + anuttamāṃ | no_votes |  |  |
+| P-043 | ceṣṭikāsu | ca + iṣṭikāsu | no_votes |  |  |
+| P-044 | cāpararātrāt | ca + apararātrāt | no_votes |  |  |
+| P-045 | cāgniparicchadam | ca + agniparicchadam | no_votes |  |  |
+| P-046 | hyamitrair | hi + amitrair | no_votes |  |  |
+| P-047 | tathājāvikavatsānāṃ | tathā + ajāvikavatsānāṃ | no_votes |  |  |
+| P-048 | copasaṃhāraṃ | ca + upasaṃhāraṃ | no_votes |  |  |
+| P-050 | ityevamādiḥ | iti + evamādiḥ | no_votes |  |  |
+| P-051 | cātivisargataḥ | ca + ativisargataḥ | no_votes |  |  |
+| P-052 | cānurādhikā | ca + anurādhikā | no_votes |  |  |
+| P-053 | kilāmayeṣu | kila + āmayeṣu | no_votes |  |  |
+| P-054 | cānum | ca + anum | no_votes |  |  |
+| P-055 | hyavanīpate | hi + avanīpate | no_votes |  |  |
+| P-056 | ityāroṭakriyā | iti + āroṭakriyā | no_votes |  |  |
+| P-057 | cāgnisamasparśaṃ | ca + agnisamasparśaṃ | no_votes |  |  |
+| P-059 | tathāniṣṭe | tathā + aniṣṭe | no_votes |  |  |
