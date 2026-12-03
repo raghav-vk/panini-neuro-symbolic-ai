@@ -15,6 +15,16 @@ with one pretraining seed: the neural word score alone scores 0.927 against the
 kosha's 0.909, and with the kosha 0.950 (`reports/pretraining-v1/DEV_RESULTS.md`).
 Further seeds, P-B and step 5 are next.
 
+**Note on 0.909 (clarification added 2026-12-03; no setting or rule changes).**
+Every kosha figure of 0.909 in this plan is the *tie-averaged* dev top-1 of
+`linear_features_short_vowel` with the kosha. A tie among k candidates earns
+1/k. The strict top-1 of the same run, where a tie counts as a miss, is 0.903.
+That is the figure `reports/pretraining-v1/DEV_RESULTS.md` pairs against.
+`docs/EXPERIMENT_PROTOCOL.md` section 11.4 lists both and confirms that 0.909
+is the pre-registered reference. For the seed 7 neural rows in that report,
+strict and tie-averaged top-1 are identical (0.950 for kosha + neural), so the
+comparison quoted above holds under either measure.
+
 ## In Plain Terms
 
 **The problem.** Splitting a fused form takes two steps:

@@ -286,8 +286,8 @@ time.
 
 The paper's validated result is sandhi-split ranking: P-A neural plus the
 kosha reaches a dev top-1 of about 0.95 against 0.909 for the kosha alone
-(`reports/pretraining-v1/DEV_RESULTS.md`). Each stage below is decided on dev
-and recorded before it runs. Only stage 1 is in scope for the current paper;
+(tie-averaged; strict top-1 0.903; `reports/pretraining-v1/DEV_RESULTS.md`).
+Each stage below is decided on dev and recorded before it runs. Only stage 1 is in scope for the current paper;
 stages 2 to 4 work towards the larger goal.
 
 ### 4.1 Where Reinforcement Learning Enters
