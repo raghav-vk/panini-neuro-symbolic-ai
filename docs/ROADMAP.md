@@ -5,7 +5,7 @@ across every plan in the project. The plans themselves keep the detail; this
 page links to them. For how the project got here, see
 [VERSIONS.md](VERSIONS.md).
 
-**Status as of 25 November 2026** (size M started). Update this page in the same pull request
+**Status as of 4 December 2026** (size M done: M becomes the encoder). Update this page in the same pull request
 that changes a step's status.
 
 | Mark | Meaning |
@@ -82,7 +82,7 @@ The first paper's claim rests on sandhi splitting
 | 3. Pretrain size S on P-A | ✅ | Three seeds |
 | 4. H-P1 and H-P2 on dev | ✅ | [dev results](../reports/pretraining-v1/DEV_RESULTS.md) |
 | 5. H-P3, fine-tuning, on dev | ✅ | No gain (0.901 against 0.903) |
-| 6. Pretrain the larger size M; run P-B | 🔄 | P-B was run with S (below the kosha). Size M was decided on 2026-11-25, with settings fixed in advance in [plan §8.1](PRETRAINING_PLAN.md#81-step-6-settings-size-m-pre-registered-2026-11-25): three seeds, dev only. The timing pilot is done: learning rate 2.5e-4, about 7 hours per seed |
+| 6. Pretrain the larger size M; run P-B | ✅ | P-B was run with S (below the kosha). Size M, with settings fixed in advance in [plan §8.1](PRETRAINING_PLAN.md#81-step-6-settings-size-m-pre-registered-2026-11-25), three seeds, dev only: H-M1 holds narrowly (kosha + neural +0.007, 95% interval [+0.001, +0.012]) and H-M2 holds (+0.010). M becomes the encoder for later work. [Dev results §4](../reports/pretraining-v1/DEV_RESULTS.md) |
 | 7. Freeze and run one test | ✅ 0.9 | [test results](../reports/pretraining-v1/test/TEST_RESULTS.md) |
 | Prose and genre balance | ⏭️ | The corpus is 29% Mahābhārata and mostly verse, and the tagger is weakest on prose. A hypothesis to test, for example by adding prose text whose licence allows it |
 

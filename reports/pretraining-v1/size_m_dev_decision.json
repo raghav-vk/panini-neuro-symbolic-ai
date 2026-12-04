@@ -1,0 +1,248 @@
+{
+  "plan": "docs/PRETRAINING_PLAN.md section 8.1",
+  "data": "dev (strict_right_lemma)",
+  "items": 988,
+  "source_groups": 984,
+  "seeds": [
+    7,
+    11,
+    19
+  ],
+  "ranker": "linear_features_short_vowel",
+  "resamples": 1000,
+  "bootstrap_seed": 1729,
+  "rows": {
+    "H-M1": {
+      "label": "kosha + neural, words scored alone (primary)",
+      "per_seed": [
+        {
+          "seed": 7,
+          "M": 0.9615384615384616,
+          "S": 0.9504048582995951,
+          "diff": 0.011133603238866396,
+          "M_only_correct": 16,
+          "S_only_correct": 5,
+          "mcnemar_p": 0.02660369873046875,
+          "M_encoder_sha256": "2fdddf671b00ce6f71a1839d55d5ae488c678214939c8fb0cf92548b95881587",
+          "S_encoder_sha256": "10c88892c53c7c9d3e4144c51efae6a3d0110ed1fb8917e6438b95bf5db20435"
+        },
+        {
+          "seed": 11,
+          "M": 0.9605263157894737,
+          "S": 0.9524291497975709,
+          "diff": 0.008097165991902834,
+          "M_only_correct": 13,
+          "S_only_correct": 5,
+          "mcnemar_p": 0.09625244140625,
+          "M_encoder_sha256": "01d27471dfb9f56580b88f26d4a8472be8f58a8591d5fb8b941a5533431d149b",
+          "S_encoder_sha256": "724290964bbd42fe0b7cc50a318eda0ad230424de61cf582df11dbdf22eb12ac"
+        },
+        {
+          "seed": 19,
+          "M": 0.9574898785425101,
+          "S": 0.9564777327935222,
+          "diff": 0.0010121457489878543,
+          "M_only_correct": 9,
+          "S_only_correct": 8,
+          "mcnemar_p": 1.0,
+          "M_encoder_sha256": "4c99284ed870d23fdca1a84bdea92e66b960f3817f8ae9ace545cbd28b74ac23",
+          "S_encoder_sha256": "0b6e715a0f43be387a52b628a805e2f092ad56dec515ba30c5274671a453e71e"
+        }
+      ],
+      "mean_diff": 0.006747638326585695,
+      "ci95": [
+        0.0013522650439486137,
+        0.01243279569892473
+      ],
+      "all_per_seed_above_0": true,
+      "ci_excludes_0": true,
+      "holds": true
+    },
+    "H-M2": {
+      "label": "neural alone, words scored alone (secondary)",
+      "per_seed": [
+        {
+          "seed": 7,
+          "M": 0.9392712550607287,
+          "S": 0.9251012145748988,
+          "diff": 0.01417004048582996,
+          "M_only_correct": 21,
+          "S_only_correct": 7,
+          "mcnemar_p": 0.012540951371192932,
+          "M_encoder_sha256": "2fdddf671b00ce6f71a1839d55d5ae488c678214939c8fb0cf92548b95881587",
+          "S_encoder_sha256": "10c88892c53c7c9d3e4144c51efae6a3d0110ed1fb8917e6438b95bf5db20435"
+        },
+        {
+          "seed": 11,
+          "M": 0.9352226720647774,
+          "S": 0.9261133603238867,
+          "diff": 0.009109311740890687,
+          "M_only_correct": 19,
+          "S_only_correct": 10,
+          "mcnemar_p": 0.13604594767093658,
+          "M_encoder_sha256": "01d27471dfb9f56580b88f26d4a8472be8f58a8591d5fb8b941a5533431d149b",
+          "S_encoder_sha256": "724290964bbd42fe0b7cc50a318eda0ad230424de61cf582df11dbdf22eb12ac"
+        },
+        {
+          "seed": 19,
+          "M": 0.937246963562753,
+          "S": 0.9291497975708503,
+          "diff": 0.008097165991902834,
+          "M_only_correct": 19,
+          "S_only_correct": 11,
+          "mcnemar_p": 0.20048842206597328,
+          "M_encoder_sha256": "4c99284ed870d23fdca1a84bdea92e66b960f3817f8ae9ace545cbd28b74ac23",
+          "S_encoder_sha256": "0b6e715a0f43be387a52b628a805e2f092ad56dec515ba30c5274671a453e71e"
+        }
+      ],
+      "mean_diff": 0.010458839406207827,
+      "ci95": [
+        0.004052684903748734,
+        0.017223910840932118
+      ],
+      "all_per_seed_above_0": true,
+      "ci_excludes_0": true,
+      "holds": true
+    },
+    "kosha + neural, in sentence": {
+      "label": "descriptive",
+      "per_seed": [
+        {
+          "seed": 7,
+          "M": 0.9544534412955465,
+          "S": 0.9504048582995951,
+          "diff": 0.004048582995951417,
+          "M_only_correct": 9,
+          "S_only_correct": 5,
+          "mcnemar_p": 0.4239501953125,
+          "M_encoder_sha256": "2fdddf671b00ce6f71a1839d55d5ae488c678214939c8fb0cf92548b95881587",
+          "S_encoder_sha256": "10c88892c53c7c9d3e4144c51efae6a3d0110ed1fb8917e6438b95bf5db20435"
+        },
+        {
+          "seed": 11,
+          "M": 0.9534412955465587,
+          "S": 0.9453441295546559,
+          "diff": 0.008097165991902834,
+          "M_only_correct": 13,
+          "S_only_correct": 5,
+          "mcnemar_p": 0.09625244140625,
+          "M_encoder_sha256": "01d27471dfb9f56580b88f26d4a8472be8f58a8591d5fb8b941a5533431d149b",
+          "S_encoder_sha256": "724290964bbd42fe0b7cc50a318eda0ad230424de61cf582df11dbdf22eb12ac"
+        },
+        {
+          "seed": 19,
+          "M": 0.951417004048583,
+          "S": 0.9423076923076923,
+          "diff": 0.009109311740890687,
+          "M_only_correct": 12,
+          "S_only_correct": 3,
+          "mcnemar_p": 0.03515625,
+          "M_encoder_sha256": "4c99284ed870d23fdca1a84bdea92e66b960f3817f8ae9ace545cbd28b74ac23",
+          "S_encoder_sha256": "0b6e715a0f43be387a52b628a805e2f092ad56dec515ba30c5274671a453e71e"
+        }
+      ],
+      "mean_diff": 0.00708502024291498,
+      "ci95": [
+        0.0030364372469635624,
+        0.011820330969267137
+      ]
+    },
+    "neural alone, in sentence": {
+      "label": "descriptive",
+      "per_seed": [
+        {
+          "seed": 7,
+          "M": 0.9321862348178138,
+          "S": 0.9271255060728745,
+          "diff": 0.005060728744939271,
+          "M_only_correct": 14,
+          "S_only_correct": 9,
+          "mcnemar_p": 0.4048728942871094,
+          "M_encoder_sha256": "2fdddf671b00ce6f71a1839d55d5ae488c678214939c8fb0cf92548b95881587",
+          "S_encoder_sha256": "10c88892c53c7c9d3e4144c51efae6a3d0110ed1fb8917e6438b95bf5db20435"
+        },
+        {
+          "seed": 11,
+          "M": 0.9281376518218624,
+          "S": 0.9119433198380567,
+          "diff": 0.016194331983805668,
+          "M_only_correct": 23,
+          "S_only_correct": 7,
+          "mcnemar_p": 0.005222879350185394,
+          "M_encoder_sha256": "01d27471dfb9f56580b88f26d4a8472be8f58a8591d5fb8b941a5533431d149b",
+          "S_encoder_sha256": "724290964bbd42fe0b7cc50a318eda0ad230424de61cf582df11dbdf22eb12ac"
+        },
+        {
+          "seed": 19,
+          "M": 0.9251012145748988,
+          "S": 0.9089068825910931,
+          "diff": 0.016194331983805668,
+          "M_only_correct": 23,
+          "S_only_correct": 7,
+          "mcnemar_p": 0.005222879350185394,
+          "M_encoder_sha256": "4c99284ed870d23fdca1a84bdea92e66b960f3817f8ae9ace545cbd28b74ac23",
+          "S_encoder_sha256": "0b6e715a0f43be387a52b628a805e2f092ad56dec515ba30c5274671a453e71e"
+        }
+      ],
+      "mean_diff": 0.012483130904183536,
+      "ci95": [
+        0.006416751097602161,
+        0.019528619528619527
+      ]
+    }
+  },
+  "label_free_and_timing": {
+    "M": [
+      {
+        "seed": 7,
+        "step": 34720,
+        "masked_byte_accuracy": 0.5495407737266907,
+        "disc_balanced_accuracy": 0.9682687130093032,
+        "seconds": 41087.19007958297,
+        "seconds_per_step": 1.1833868110478967
+      },
+      {
+        "seed": 11,
+        "step": 34720,
+        "masked_byte_accuracy": 0.5505148900640133,
+        "disc_balanced_accuracy": 0.9664236945591187,
+        "seconds": 21612.084715125035,
+        "seconds_per_step": 0.6224678777397763
+      },
+      {
+        "seed": 19,
+        "step": 34720,
+        "masked_byte_accuracy": 0.5539938769830225,
+        "disc_balanced_accuracy": 0.9679528570396254,
+        "seconds": 39711.62362537498,
+        "seconds_per_step": 1.1437679615603393
+      }
+    ],
+    "S": [
+      {
+        "seed": 7,
+        "step": 34720,
+        "masked_byte_accuracy": 0.514750904536599,
+        "disc_balanced_accuracy": 0.9547218719186561,
+        "seconds": 7043.839304875,
+        "seconds_per_step": 0.20287555601598503
+      },
+      {
+        "seed": 11,
+        "step": 34720,
+        "masked_byte_accuracy": 0.5137767881992764,
+        "disc_balanced_accuracy": 0.9535085654078271,
+        "seconds": 6310.851081083005,
+        "seconds_per_step": 0.18176414404040914
+      },
+      {
+        "seed": 19,
+        "step": 34720,
+        "masked_byte_accuracy": 0.5132201502922349,
+        "disc_balanced_accuracy": 0.9571986023081962,
+        "seconds": 6314.450000499986,
+        "seconds_per_step": 0.18186779955357105
+      }
+    ]
+  }
+}
