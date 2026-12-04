@@ -19,7 +19,7 @@ that test part is spent.
 | 0.7 | [rlcd-stage3/](rlcd-stage3/) | [SUMMARY_TAGGER.md](rlcd-stage3/SUMMARY_TAGGER.md) | Dev: tagger, joint and Platt calibration |
 | 0.8 | [rlcd-stage3/test/](rlcd-stage3/test/) | [TEST_RESULTS.md](rlcd-stage3/test/TEST_RESULTS.md) | Test (one frozen run) |
 | 0.9 | [pretraining-v1/test/](pretraining-v1/test/) | [TEST_RESULTS.md](pretraining-v1/test/TEST_RESULTS.md) | Test (one frozen run) |
-| 0.10 | `review-pilot/pilot-1/` (after 1 December 2026) | — | Pilot, written automatically |
+| 0.10 | `review-pilot/pilot-1/` (after 8 January 2027) | — | Pilot, written automatically |
 
 Versions 0.2 (a split design) and 0.6 (the switch to SLP1) have no folder of
 their own; their evidence is in the protocol, sections 9.5 and 11.4.

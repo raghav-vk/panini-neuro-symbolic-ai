@@ -4,8 +4,8 @@ Drafts to adapt. Attach `flyer.png` (portrait, for WhatsApp and social
 media) or `review-site-qr.png` (the QR code alone). Both open
 https://raghav-vk.github.io/panini-neuro-symbolic-ai/
 
-The round closes **Tuesday 1 December 2026, 23:59 UTC** (Wednesday
-2 December, 05:29 IST).
+The round closes **Friday 8 January 2027, 23:59 UTC** (Saturday
+9 January, 05:29 IST). It was extended from 1 December 2026.
 
 ## Short Message (WhatsApp, Telegram, SMS)
 
@@ -22,7 +22,7 @@ The round closes **Tuesday 1 December 2026, 23:59 UTC** (Wednesday
 > Devanagari or IAST. Answers stay sealed until the round closes, and the
 > top reviewers are credited by name.
 >
-> The round closes on Tuesday 1 December (end of day UTC, early Wednesday
+> The round closes on Friday 8 January (end of day UTC, early Saturday
 > morning in India).
 >
 > 👉 https://raghav-vk.github.io/panini-neuro-symbolic-ai/
@@ -33,7 +33,7 @@ The round closes **Tuesday 1 December 2026, 23:59 UTC** (Wednesday
 
 ## Email
 
-**Subject:** Can you spare 45 minutes for Sanskrit? A one-week review round
+**Subject:** Can you spare 45 minutes for Sanskrit? A short review round
 
 Dear [name],
 
@@ -48,7 +48,7 @@ Models are only as good as their data, and this effort needs a lot of help
 from the community to create, validate and correct datasets. Our training
 data comes from the Digital Corpus of Sanskrit, and some of its word splits
 at sandhi junctions are wrong. Before building a larger review app, I'm
-running a one-week pilot with a small group of readers I trust, and I would
+running a short pilot with a small group of readers I trust, and I would
 be grateful if you would take part.
 
 **What you do.** You check 60 short items. Each shows a sentence with one
@@ -63,7 +63,7 @@ that no one can read them before the round closes. You then paste them into
 a short form, which needs a free GitHub account. A bot confirms receipt
 within a few minutes.
 
-**Deadline.** Tuesday 1 December 2026, 23:59 UTC (Wednesday 2 December,
+**Deadline.** Friday 8 January 2027, 23:59 UTC (Saturday 9 January,
 05:29 IST). Answers handed in later are not scored.
 
 **Credit.** Results and a leaderboard are published automatically when the
@@ -83,8 +83,8 @@ Raghav Karnam
 
 ## Reminder (send about 48 hours before the close)
 
-> A gentle reminder: the Sanskrit review round closes on Tuesday 1 December at
-> 23:59 UTC (early Wednesday morning in India). If you've started, your
+> A gentle reminder: the Sanskrit review round closes on Friday 8 January at
+> 23:59 UTC (early Saturday morning in India). If you've started, your
 > answers are saved in your browser, so just open the worksheet again on the
 > same device and click **Hand in** when you're done.
 > https://raghav-vk.github.io/panini-neuro-symbolic-ai/

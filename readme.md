@@ -25,7 +25,7 @@ Main results so far, all on held-out test data
 | 0.9 | Answering only at confidence of at least 0.95 covers 76% to 79% of items, with 99.4% to 99.5% of those answers right |
 | 0.8 | For whole-word morphology, pretraining helps the tagger (+0.061), but beating the kosha baseline did not hold ([report](reports/rlcd-stage3/test/TEST_RESULTS.md)) |
 
-**Now (0.10):** a community review pilot is open until 1 December 2026.
+**Now (0.10):** a community review pilot is open until 8 January 2027 (extended from 1 December 2026).
 [Take part](https://raghav-vk.github.io/panini-neuro-symbolic-ai/).
 
 Implemented:

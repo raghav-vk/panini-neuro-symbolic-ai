@@ -2,7 +2,7 @@
 
 **Status:** Draft for discussion, 2026-11-23. Stage 0, the pilot, is built
 and running as version 0.10 ([data/reviews/pilot/](../data/reviews/pilot/README.md);
-round closes 2026-12-01). Stages 1 and 2 are not built. Section 10 lists the
+round extended to close 2027-01-08). Stages 1 and 2 are not built. Section 10 lists the
 decisions needed before building them.
 
 ## In Plain Terms
