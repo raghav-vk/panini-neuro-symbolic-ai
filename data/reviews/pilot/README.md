@@ -38,8 +38,8 @@ don't guess to avoid it.
 where readers agree. Please don't discuss the items with other reviewers
 until everyone has handed in.
 
-**Hand in before the deadline.** The round runs for one week and closes on
-**Tuesday 1 December 2026 at 23:59 UTC**. The worksheet and the welcome
+**Hand in before the deadline.** The round closes on **Friday 8 January 2027
+at 23:59 UTC** (extended from 1 December 2026, when no hand-ins had arrived). The worksheet and the welcome
 page count down to it. Answers handed in later are not scored.
 
 1. Click **Hand in**. The worksheet seals your answers: they are encrypted

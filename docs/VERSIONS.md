@@ -37,7 +37,7 @@ anything. The table marks which is which.
 | [0.7](#07-rlcd-calibration-constraints-and-a-tagger) | 14 Nov | Does the model know when it is unsure, and can the approach grow to morphology? | Well calibrated; abstaining at 0.95 gives over 99% accuracy on about 80% of items | Dev |
 | [0.8](#08-frozen-test-of-the-morphological-tagger) | 14 Nov | Do the stage 3 tagger findings hold on unseen texts? | Pretraining helps (+0.061); beating the kosha does not hold | Test |
 | [0.9](#09-frozen-test-of-sandhi-pretraining) | 14 to 23 Nov | Do the pretraining findings hold on the sandhi test set? | Neural + kosha helps (+0.018); neural alone does not replace the kosha | Test |
-| [0.10](#010-community-review-pilot) | 23 Nov to 1 Dec | Can a wider group of readers check data reliably? | Round open until 1 December 2026, 23:59 UTC | Pilot |
+| [0.10](#010-community-review-pilot) | 23 Nov to 8 Jan | Can a wider group of readers check data reliably? | Round open until 8 January 2027, 23:59 UTC (extended from 1 December) | Pilot |
 
 ## 0.1 Base Protocol and Development Run
 
@@ -227,5 +227,8 @@ before formal adoption, and the protocol says so.
   of reviewers answer every item; median control accuracy of at least 85%;
   agreement (Gwet's AC1) of at least 0.60. If all four hold, build the
   hosted app.
-- **Results.** Due after the round closes on 1 December 2026, 23:59 UTC, in
+- **Deadline extended (2026-12-04).** No valid hand-ins arrived by 1 December, so
+  nothing was scored. The round was re-opened with the same items and criteria
+  to invite more reviewers.
+- **Results.** Due after the round closes on 8 January 2027, 23:59 UTC, in
   `reports/review-pilot/pilot-1/` (written automatically).

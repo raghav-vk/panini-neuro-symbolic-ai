@@ -18,8 +18,8 @@ that changes a step's status.
 
 ## Now: the Five Things That Matter Most
 
-1. 🔄 **Community review pilot (0.10).** The round closes on
-   1 December 2026, 23:59 UTC. Scoring, the report and the results PR are
+1. 🔄 **Community review pilot (0.10).** Re-opened on 4 December 2026 after no valid
+   hand-ins by the first deadline; it now closes on 8 January 2027, 23:59 UTC. Scoring, the report and the results PR are
    automatic. Then decide on stage 1 of the review app against the four
    criteria fixed in advance.
 2. ⏸️ **Expert review: grammarian.** The 18 draft rules (#65), compound
@@ -111,7 +111,7 @@ The first paper's claim rests on sandhi splitting
 | --- | --- | --- |
 | Expert review packets and worksheets | ✅ | Waiting for the reviewers (see "Now") |
 | Review app design | ✅ | [design](REVIEW_APP_DESIGN.md) |
-| Stage 0 pilot, round pilot-1 | 🔄 0.10 | Closes 1 December; results PR opens automatically |
+| Stage 0 pilot, round pilot-1 | 🔄 0.10 | Extended: no valid hand-ins by 1 December, so re-opened with the same items and criteria; closes 8 January 2027; results PR opens automatically |
 | Decisions for stage 1: audience, contribution licence, hosting, name | ⏸️ | Project owner ([design §10](REVIEW_APP_DESIGN.md#10-decisions-needed)) |
 | Stage 1: hosted app | 🕓 | Only if the pilot meets its criteria |
 | Stage 2: route items by model confidence | 🕓 | After stage 1 |
