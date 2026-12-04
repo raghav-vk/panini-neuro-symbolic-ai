@@ -1,7 +1,8 @@
-# Pretraining: Dev Results (H-P1, H-P2)
+# Pretraining: Dev Results (H-P1, H-P2, H-M1, H-M2)
 
 **Dev only.** The right-word holdout test set was not read. Sections 1 and 2 are the first run (P-A, seed 7);
 section 3 adds seeds 11 and 19, the strict P-B corpus and fine-tuning (H-P3), from the 2026-11-02 overnight queue.
+Section 4 is step 6, size M against size S (plan section 8.1), from the 2026-12-03 queue.
 
 Encoder: size S (4.94M parameters), P-A, both objectives, 10 passes (34,720 steps,
 1 h 57 min on an Apple M5 Pro through MPS), seed 7. The final checkpoint is used;
@@ -84,3 +85,55 @@ and 1 to 14 wins each, so the Transformer adds almost nothing on top of the feat
 Pretraining is within seed noise of scratch. Without the kosha, the pretrained ranker
 (0.830) beats the linear lexical-only ranker (0.778) but is far below linear + neural
 score (0.925). No from-scratch, no-kosha control was run.
+
+## 4. Size M against Size S (H-M1, H-M2; plan section 8.1)
+
+**Dev only**, settings pre-registered on 2026-11-25 before any M result. Size M: width 512, 6 layers,
+8 heads, 19.3M parameters, P-A, both objectives, 10 passes (34,720 steps), learning rate 2.5e-4 (chosen
+by the pilot rule), seeds 7, 11 and 19, final checkpoints. Records: `pretrain_M_PA_seed{7,11,19}.json`.
+Every row uses `linear_features_short_vowel` on the 988 dev items and pairs each M seed with the S
+encoder of the same seed. Intervals: source-group bootstrap (984 groups, 1,000 resamples, seed 1729)
+of the mean of the three per-seed differences. Full record: `size_m_dev_decision.json`, from
+`scripts/compare_pretraining_size_m.py`. No row has ties, so top-1 and tie-averaged agree.
+
+### H-M1 (primary): kosha + neural, words scored alone — holds
+
+| Seed | M | S | M − S | Only M right / only S right | McNemar p |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 7 | 0.962 | 0.950 | +0.011 | 16 / 5 | 0.027 |
+| 11 | 0.961 | 0.952 | +0.008 | 13 / 5 | 0.096 |
+| 19 | 0.957 | 0.956 | +0.001 | 9 / 8 | 1.0 |
+| **Mean** | | | **+0.007** | 95% interval **[+0.001, +0.012]** | |
+
+### H-M2 (secondary): neural alone, words scored alone — holds
+
+| Seed | M | S | M − S | Only M right / only S right | McNemar p |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 7 | 0.939 | 0.925 | +0.014 | 21 / 7 | 0.013 |
+| 11 | 0.935 | 0.926 | +0.009 | 19 / 10 | 0.14 |
+| 19 | 0.937 | 0.929 | +0.008 | 19 / 11 | 0.20 |
+| **Mean** | | | **+0.010** | 95% interval **[+0.004, +0.017]** | |
+
+### Descriptive
+
+| Words scored in their sentence | Seeds 7 / 11 / 19, M − S | Mean | 95% interval |
+| --- | --- | ---: | --- |
+| Kosha + neural | +0.004 / +0.008 / +0.009 | +0.007 | [+0.003, +0.012] |
+| Neural alone | +0.005 / +0.016 / +0.016 | +0.012 | [+0.006, +0.020] |
+
+| Encoder | Masked-byte accuracy (final, dev) | Discrimination, balanced | Training time |
+| --- | --- | --- | --- |
+| M, seeds 7 / 11 / 19 | 0.550 / 0.551 / 0.554 | 0.968 / 0.966 / 0.968 | 11.4 / 6.0 / 11.0 h (1.18 / 0.62 / 1.14 s per step) |
+| S, seeds 7 / 11 / 19 | 0.515 / 0.514 / 0.513 | 0.955 / 0.954 / 0.957 | 2.0 / 1.8 / 1.8 h |
+
+Training time is on an Apple M5 Pro through MPS, with `caffeinate`. The M runs shared the machine with
+interactive use and memory pressure (swap near full at times); seed 11, run overnight on an idle machine,
+shows the uncontended speed. The pilot's 0.725 s per step (about 21 hours for three seeds) became
+28.4 hours in total.
+
+**Reading.** Both hypotheses hold under the pre-registered rule, so M becomes the encoder for later work
+(plan section 8.1). The gain is small: about 7 items in 988 with the kosha, about 10 without it. H-M1 holds
+narrowly: seed 19 is ahead by one item net (9 against 8), and the interval's lower bound is +0.001. H-M2
+is the steadier result, with every seed ahead by 8 to 14 items net. This is dev evidence only; a claim
+about M on test waits for the gold set (#63).
+

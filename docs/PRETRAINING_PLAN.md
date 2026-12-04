@@ -356,6 +356,16 @@ reported.
 gives the estimate. Runs use `caffeinate` so that the Mac does not sleep,
 because sleep inflated two earlier run times.
 
+**Outcome (2026-12-04): H-M1 and H-M2 hold; M becomes the encoder.**
+Full results: `reports/pretraining-v1/DEV_RESULTS.md` section 4.
+- H-M1, kosha + neural, words alone: per-seed differences +0.011, +0.008
+  and +0.001 (seeds 7, 11, 19); mean +0.007, 95% interval [+0.001, +0.012].
+  It holds narrowly: seed 19 is ahead by one item net.
+- H-M2, neural alone, words alone: +0.014, +0.009 and +0.008; mean +0.010,
+  95% interval [+0.004, +0.017].
+- Training took 28.4 hours for the three seeds, not the 21 estimated,
+  because the machine was shared.
+
 ## 9. Test-Set Reuse
 
 The right-word holdout test set has already been evaluated three times:
