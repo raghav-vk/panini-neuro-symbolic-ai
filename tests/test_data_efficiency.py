@@ -112,6 +112,10 @@ class Plan(unittest.TestCase):
 
 class EndToEnd(unittest.TestCase):
     def test_every_condition_runs_and_reports(self):
+        try:
+            import torch  # noqa: F401
+        except ImportError:  # the CPU training job runs this test; the plain test job has no torch
+            self.skipTest("needs torch")
         tiny = {"epochs": 1, "width": 8, "layers": 1, "heads": 2, "max_length": 64, "pooling": "mean",
                 "external_lexicon": True, "boundary_vowel_feature": True, "device": "cpu"}
         with TemporaryDirectory() as tmp, mock.patch.object(de, "SIZES", (10, None)), \
