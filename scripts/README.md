@@ -14,6 +14,7 @@ See [Quick Start](../QUICKSTART.md) for commands in execution order.
 | `validate_review.py` | Check a reviewer's answers file or rule decision file before it is committed |
 | `prepare_experiment.py` | Admit synthetic, silver DCS or reviewed examples, build four holdouts and forward-certified candidates |
 | `run_experiment.py` | CPU baselines, five-seed ranker training, ablations, checkpoint and metric artifacts; `--dev-only` never reads test, `--pretrained` starts from a pretrained encoder |
+| `run_data_efficiency.py` | Amendment 0.11 on dev: learning curves at 250 / 1,000 / 5,000 / all examples and the rule, context, count and random-split ablations, with the E1 to E6 verdicts; resumes after interruption, `--dry-run` lists the 260 runs |
 | `compare_paired.py` | Paired bootstrap and per-seed McNemar comparison of saved test predictions against a baseline |
 | `build_pretraining_corpus.py` | Build the decontaminated pretraining corpora P-A and P-B from DCS_pick, with an audit report (`docs/PRETRAINING_PLAN.md` section 3) |
 | `attribute_pretraining_texts.py` | List which DCS texts the pretraining corpora come from, by matching sentences against the DCS CoNLL-U treebank |

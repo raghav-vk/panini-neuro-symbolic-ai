@@ -657,6 +657,28 @@ this was corrected. The 0.943 reference score was measured on the IAST file,
 so the R-K score on the SLP1 file may differ slightly. Full text: section 7
 of the amendment.
 
+### 11.8 Data-Efficiency Curves and Ablations, Dev Only (Amendment 0.11)
+
+Pre-registered on 2026-12-09, before any of its conditions was run. The full
+text is `docs/DATA_EFFICIENCY_ABLATION_PLAN.md`, and the runner is
+`scripts/run_data_efficiency.py`. Together they implement sections 13 and
+15 for the current systems.
+
+- **Scope.** Dev only (988 items), in the right-word holdout. The test set
+  is spent (section 11.7) and is not read. Every result is descriptive. The
+  gold set must replicate any claim.
+- **Systems.** Frequency, R-K, R-N and R-KN with the size M encoders, and
+  the tiny Transformer with the kosha features.
+- **Data efficiency.** Training sizes 250, 1,000, 5,000 and all 9,066, five
+  seeds. Each seed draws its own nested subsets.
+- **Ablations.** No rule identifiers; randomised rule identifiers; no
+  context (Transformer only); no training-count features (R-KN); and
+  random-split training scored on the strict dev set. "No proof features" is
+  the same as "no rule identifiers" in the current code. "No hard candidate
+  constraint" needs baseline B3 and is deferred.
+- **Expectations E1 to E6.** Stated in advance, with sign and interval rules.
+  All are reported, whatever the outcome.
+
 ## 12. Baselines
 
 Run at least these baselines under identical splits:
