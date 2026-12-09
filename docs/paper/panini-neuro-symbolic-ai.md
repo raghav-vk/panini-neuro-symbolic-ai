@@ -687,13 +687,66 @@ The calibration figures are dev only. The gate itself was tested once
 accepts 76 to 79% of test items at 0.994 to 0.995 accuracy, against 0.956 to
 0.966 overall.
 
-### 11.5 Not Yet Run
+### 11.5 Data Efficiency and Ablations (Development Data)
+
+Pre-registered as amendment 0.11 (protocol section 11.8), with six
+expectations stated in advance. Every condition was run once on the 988 dev
+items of the right-word holdout. Dev had been used to choose earlier
+settings, so these results are descriptive. The gold set must replicate
+them. Systems:
+- F: frequency;
+- R-K: linear ranker + kosha;
+- R-N: linear ranker + pretrained word score, no kosha;
+- R-KN: linear ranker + kosha + word score, with the 19.3M-parameter size M
+  encoders;
+- T: the tiny Transformer of Section 11.2.
+
+| Dev top-1 | 250 | 1,000 | 5,000 | 9,066 (all) |
+| --- | ---: | ---: | ---: | ---: |
+| F | 0.732 | 0.767 | 0.777 | 0.773 |
+| R-K | 0.889 | 0.901 | 0.906 | 0.903 |
+| R-N | 0.927 | 0.937 | 0.940 | 0.937 |
+| R-KN | **0.942** | **0.949** | **0.962** | **0.959** |
+| T | 0.466 ± 0.110 | 0.678 ± 0.048 | 0.868 ± 0.014 | 0.888 ± 0.016 |
+
+Each cell is the mean of 5 runs (15 for R-N and R-KN: 5 seeds × 3
+encoders). Each seed draws its own nested training subset. Seed SD is at
+most 0.006 except where shown.
+
+**What this shows (dev):**
+- **Pretraining stands in for labels.** R-KN with 250 labelled examples is
+  ahead of R-K with all 9,066. At 1,000 the margin is +0.046
+  [+0.026, +0.068]. The linear rankers level off by about 1,000 examples.
+- **The word score's gain is the same at every size,** about 0.05. It fills
+  the dictionary's gaps, and labels do not close them.
+- **The from-scratch Transformer needs the data.** It is 0.42 behind R-K at
+  250 examples, and still 0.015 behind at 9,066.
+- **Rule identifiers do not help the rankers choose.** Removing them, or
+  replacing them at random, changes R-KN and T by at most 0.002. The rules
+  do their work by building the candidate set (99.9% recall) and its
+  proofs; once that set exists, rule identity adds no ranking signal.
+  Protocol hypothesis H4 is not supported.
+- **Context does not help the Transformer** (+0.006 without it).
+- **Labels matter through left-word counts.** Removing the training-count
+  features from R-KN costs 0.042.
+- **The strict holdout removes a real advantage for R-K.** Training on the
+  random split, which contains dev items' right-hand words, raises R-K by
+  0.016 at the same size. For T the effect is mixed (−0.013 at matched
+  size, +0.030 with all 31,670 rows).
+
+The "no hard candidate constraint" ablation needs an unconstrained
+generator (baseline B3) and has not been run.
+
+Full results: `reports/data-efficiency-v1/DEV_RESULTS.md`.
+
+### 11.6 Not Yet Run
 
 The planned study of Sections 3 and 10 remains to be done:
 - the expert-reviewed rule inventory and the expert-verified gold test set
   (`docs/GOLD_SET_PLAN.md`; the texts are reserved, see Section 12.2)
 - the both-lemma strict holdout (Phase 2)
-- the data-efficiency curves and the ablations of Section 10.3
+- the gold-set replication of Section 11.5, and the "no hard candidate
+  constraint" ablation (baseline B3)
 - the blinded expert evaluation of Section 13
 
 Their results will be reported in this section when they exist.

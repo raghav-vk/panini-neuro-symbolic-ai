@@ -8,6 +8,10 @@ with this plan. These settings must not change after the first result has
 been seen. Any change is recorded as a dated amendment below this line,
 with its reason.
 
+**Run (2026-12-09):** all 260 conditions, once, from merge commit
+`f7e6d73`. Results: `reports/data-efficiency-v1/DEV_RESULTS.md`. E1 and E3
+were met; E2, E4, E5 and E6 were not.
+
 ## 1. Why, and What This Can Show
 
 The paper needs to say how many labelled examples each ranker needs, and
@@ -152,4 +156,9 @@ only and says which expectations the gold set must replicate.
 
 ## Amendments After Pre-Registration
 
-None.
+**Erratum (2026-12-09, after the run; no setting changes).** Section 5
+calls the amendment 0.3 ablations "earlier dev runs". They were scored on the
+right-word test set, within its disclosed second use (paper section 11.2).
+Their direction is as stated: removing context or rules changed top-1 by
++0.006 and +0.008. Nothing in this plan's settings or expectations depended
+on where they were scored.
