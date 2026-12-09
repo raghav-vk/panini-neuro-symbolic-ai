@@ -5,7 +5,7 @@ across every plan in the project. The plans themselves keep the detail; this
 page links to them. For how the project got here, see
 [VERSIONS.md](VERSIONS.md).
 
-**Status as of 4 December 2026** (size M done: M becomes the encoder). Update this page in the same pull request
+**Status as of 9 December 2026** (housekeeping done; the 0.9 result is in the protocol). Update this page in the same pull request
 that changes a step's status.
 
 | Mark | Meaning |
@@ -57,7 +57,7 @@ The first paper's claim rests on sandhi splitting
 | Data-efficiency curves and ablations of paper §10.3 | ⏭️ | — | [paper §11.5](paper/panini-neuro-symbolic-ai.md) |
 | Blinded expert evaluation of 200 outputs | 🕓 | Gold set and reviewers | [protocol §17](EXPERIMENT_PROTOCOL.md#17-expert-evaluation) |
 | Comparison with prior Sanskrit segmentation work | ⏭️ | — | [paper §2](paper/panini-neuro-symbolic-ai.md) |
-| Record the 0.9 result in protocol §11.7 | ⏭️ | — | [protocol §11.7](EXPERIMENT_PROTOCOL.md#117-frozen-settings-for-the-sandhi-pretraining-test-run-amendment-09) |
+| Record the 0.9 result in protocol §11.7 | ✅ | — | [protocol §11.7](EXPERIMENT_PROTOCOL.md#117-frozen-settings-for-the-sandhi-pretraining-test-run-amendment-09) |
 
 **Release gates** ([protocol §18](EXPERIMENT_PROTOCOL.md#18-test-ladder)):
 
@@ -77,7 +77,7 @@ The first paper's claim rests on sandhi splitting
 
 | Step | Status | Notes |
 | --- | --- | --- |
-| 1. Build P-A and P-B with the audit | ✅ | [corpus audit](../reports/pretraining-v1/corpus_audit.json), [texts](../reports/pretraining-v1/CORPUS_TEXTS.md); issue #61 can close |
+| 1. Build P-A and P-B with the audit | ✅ | [corpus audit](../reports/pretraining-v1/corpus_audit.json), [texts](../reports/pretraining-v1/CORPUS_TEXTS.md); issue #61 closed |
 | 2. Timing pilot | ✅ | [pilot](../reports/pretraining-v1/pilot_S_1000_steps.json) |
 | 3. Pretrain size S on P-A | ✅ | Three seeds |
 | 4. H-P1 and H-P2 on dev | ✅ | [dev results](../reports/pretraining-v1/DEV_RESULTS.md) |
@@ -120,9 +120,9 @@ The first paper's claim rests on sandhi splitting
 
 | Item | Status | Notes |
 | --- | --- | --- |
-| Record the rebuild command for the SLP1 silver data (0.6) | ⏭️ | Never written down ([data map](../data/README.md)) |
-| Update stale status lines in the pretraining plan and the RLCD specifications | ⏭️ | They predate the 0.9 run and the adoption of 0.7 |
-| Review open issues from January | ✅ | Closed on 2026-11-25: #33, #52 and #58 as done by current code; #30 to #32 as superseded. #61 (pretraining step 1) is done and can be closed too |
+| Record the rebuild command for the SLP1 silver data (0.6) | ✅ | In the [data map](../data/README.md#rebuilding-the-slp1-silver-data); a rebuild on 2026-12-09 was byte-identical |
+| Update stale status lines in the pretraining plan and the RLCD specifications | ✅ | Updated 2026-12-09 for the 0.9 run, size M and the adoption of 0.7 |
+| Review open issues from January | ✅ | Closed on 2026-11-25: #33, #52 and #58 as done by current code; #30 to #32 as superseded. #61 (pretraining step 1) closes with the December housekeeping |
 | Report Vidyut's declension of feminine stems upstream | ⏸️ | Project owner's approval before contacting upstream |
 
 The protocol's original work queue (§20, August 2026) is kept as a record;

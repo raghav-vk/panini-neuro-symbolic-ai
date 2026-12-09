@@ -657,6 +657,22 @@ this was corrected. The 0.943 reference score was measured on the IAST file,
 so the R-K score on the SLP1 file may differ slightly. Full text: section 7
 of the amendment.
 
+**Result (2026-11-23, one run, merge commit 564d1f1).**
+`reports/pretraining-v1/test/TEST_RESULTS.md`. Every frozen hash matched;
+nothing was trained or tuned on test, and there was no re-run.
+- **T-P1 not supported.** R-N against R-K: −0.013 [−0.033, +0.006]; two
+  seeds fall outside the 0.010 margin.
+- **T-P1s not supported.**
+- **T-P2 supported.** R-KN against R-K: +0.018 [+0.004, +0.033], positive
+  for every seed. About a third of the dev gain.
+- **T-P3 supported.** R-KN coverage at τ = 0.95 is 0.762 to 0.788, at
+  0.994 to 0.995 accuracy.
+
+R-K scores 0.942 on the SLP1 file, against 0.943 on the IAST file, as the
+erratum anticipated. The right-word holdout test set has now been used four
+times; the paper's next confirmatory test needs the gold set
+(`docs/GOLD_SET_PLAN.md`).
+
 ## 12. Baselines
 
 Run at least these baselines under identical splits:

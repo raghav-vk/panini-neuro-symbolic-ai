@@ -4,16 +4,20 @@
 (section 11.3) on 2026-10-24. Since amendment 0.6 (2026-10-30), all corpora
 and model input are SLP1.
 
-**Test settings (2026-11-14):** frozen by protocol amendment 0.9 (section
-11.7, `docs/SANDHI_PRETRAINING_TEST_AMENDMENT.md`), the step 7 amendment.
-The test run follows once its frozen script is merged.
+**Progress (updated 2026-12-09):** all seven steps of section 8 are done.
 
-**Progress (2026-11-02):** step 1 (corpora, `reports/pretraining-v1/corpus_audit.json`)
-and step 2 (timing pilot, `reports/pretraining-v1/pilot_S_1000_steps.json`) are done.
-Step 3 (size S on P-A, 10 passes) is done, and step 4 has a first dev result
-with one pretraining seed: the neural word score alone scores 0.927 against the
-kosha's 0.909, and with the kosha 0.950 (`reports/pretraining-v1/DEV_RESULTS.md`).
-Further seeds, P-B and step 5 are next.
+- Steps 1 to 5 on dev: `reports/pretraining-v1/DEV_RESULTS.md`. The neural
+  word score plus the kosha beats the kosha alone (H-P2); fine-tuning the
+  encoder as the picker (H-P3) gives no gain; strict P-B stays below the kosha.
+- Step 6: size M beats size S on dev (H-M1 narrowly, H-M2), so M is the
+  encoder for later work (section 8.1, `DEV_RESULTS.md` section 4).
+- Step 7: the one frozen test run under amendment 0.9 (2026-11-23, size S),
+  `reports/pretraining-v1/test/TEST_RESULTS.md`. Kosha + neural beats the
+  kosha by +0.018 (T-P2 supported) and the gate transfers (T-P3); the neural
+  score alone does not replace the kosha (T-P1 not supported).
+
+The plain-terms section below describes the plan as it was adopted, before
+these results; its "today" means October 2026.
 
 **Note on 0.909 (clarification added 2026-12-03; no setting or rule changes).**
 Every kosha figure of 0.909 in this plan is the *tie-averaged* dev top-1 of
