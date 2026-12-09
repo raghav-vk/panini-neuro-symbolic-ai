@@ -54,7 +54,7 @@ The first paper's claim rests on sandhi splitting
 | Silver sample review | ⏸️ | Text reader (#67), grammarian (#68) | [reviewer guide](../data/reviews/README.md) |
 | Gold test set: pilot, main pass, adjudication | ⏭️ then ⏸️ | Both reviewers (#69, #70, #71) | [gold-set plan](GOLD_SET_PLAN.md) |
 | Phase 2: inflected left words | 🕓 | A morphological generator; the gold set covers it | #64, [protocol §9.5](EXPERIMENT_PROTOCOL.md#95-right-word-holdout-amendment-02) |
-| Data-efficiency curves and ablations of paper §10.3 | ⏭️ | — | [paper §11.5](paper/panini-neuro-symbolic-ai.md) |
+| Data-efficiency curves and ablations of paper §10.2 and §10.3 | 🔄 pre-registered (0.11), dev only | Merge of the plan, then about three hours of CPU; B3 (no hard constraint) deferred | [plan](DATA_EFFICIENCY_ABLATION_PLAN.md) |
 | Blinded expert evaluation of 200 outputs | 🕓 | Gold set and reviewers | [protocol §17](EXPERIMENT_PROTOCOL.md#17-expert-evaluation) |
 | Comparison with prior Sanskrit segmentation work | ⏭️ | — | [paper §2](paper/panini-neuro-symbolic-ai.md) |
 | Record the 0.9 result in protocol §11.7 | ✅ | — | [protocol §11.7](EXPERIMENT_PROTOCOL.md#117-frozen-settings-for-the-sandhi-pretraining-test-run-amendment-09) |

@@ -657,21 +657,27 @@ this was corrected. The 0.943 reference score was measured on the IAST file,
 so the R-K score on the SLP1 file may differ slightly. Full text: section 7
 of the amendment.
 
-**Result (2026-11-23, one run, merge commit 564d1f1).**
-`reports/pretraining-v1/test/TEST_RESULTS.md`. Every frozen hash matched;
-nothing was trained or tuned on test, and there was no re-run.
-- **T-P1 not supported.** R-N against R-K: −0.013 [−0.033, +0.006]; two
-  seeds fall outside the 0.010 margin.
-- **T-P1s not supported.**
-- **T-P2 supported.** R-KN against R-K: +0.018 [+0.004, +0.033], positive
-  for every seed. About a third of the dev gain.
-- **T-P3 supported.** R-KN coverage at τ = 0.95 is 0.762 to 0.788, at
-  0.994 to 0.995 accuracy.
+### 11.8 Data-Efficiency Curves and Ablations, Dev Only (Amendment 0.11)
 
-R-K scores 0.942 on the SLP1 file, against 0.943 on the IAST file, as the
-erratum anticipated. The right-word holdout test set has now been used four
-times; the paper's next confirmatory test needs the gold set
-(`docs/GOLD_SET_PLAN.md`).
+Pre-registered on 2026-12-09, before any of its conditions was run. The full
+text is `docs/DATA_EFFICIENCY_ABLATION_PLAN.md`, and the runner is
+`scripts/run_data_efficiency.py`. Together they implement sections 13 and
+15 for the current systems.
+
+- **Scope.** Dev only (988 items), in the right-word holdout. The test set
+  is spent (section 11.7) and is not read. Every result is descriptive. The
+  gold set must replicate any claim.
+- **Systems.** Frequency, R-K, R-N and R-KN with the size M encoders, and
+  the tiny Transformer with the kosha features.
+- **Data efficiency.** Training sizes 250, 1,000, 5,000 and all 9,066, five
+  seeds. Each seed draws its own nested subsets.
+- **Ablations.** No rule identifiers; randomised rule identifiers; no
+  context (Transformer only); no training-count features (R-KN); and
+  random-split training scored on the strict dev set. "No proof features" is
+  the same as "no rule identifiers" in the current code. "No hard candidate
+  constraint" needs baseline B3 and is deferred.
+- **Expectations E1 to E6.** Stated in advance, with sign and interval rules.
+  All are reported, whatever the outcome.
 
 ## 12. Baselines
 
