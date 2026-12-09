@@ -6,7 +6,7 @@
 
 > **Status:** Draft design, not adopted; no results. All probabilities,
 > latencies and ECE values below are illustrative, not measured. Reviewed in
-> `docs/RLCD_TRANSITION_PLAN.md` (draft amendment 0.7), which lists the known
+> `docs/RLCD_TRANSITION_PLAN.md` (amendment 0.7, adopted 2026-11-14), which lists the known
 > gaps. RLCD and the Choice, Score and Noul primitives come from Jev (Guo et
 > al., *Just Ask Jev: Reinforcement Learning for Calibrated Decisions as a
 > Zero-Shot Detector of AI Alignment Failures*, arXiv:2609.29429, 2026).
