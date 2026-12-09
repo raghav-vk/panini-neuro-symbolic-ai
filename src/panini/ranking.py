@@ -147,10 +147,11 @@ def build_lexicon(train, external=False, boundary_vowels=False, neural=False):
 LEXICAL_FEATURES = 5
 
 
-def lexical_features(lexicon, row, candidate, exclude_self=False, use_rules=True):
+def lexical_features(lexicon, row, candidate, exclude_self=False, use_rules=True, use_counts=True):
     """Counts for one candidate; exclude_self drops a training row's own occurrence (leave-one-out).
 
     Without use_rules the rule-frequency feature is zero, so the no-rules ablation sees no rule identity.
+    Without use_counts the four training word-count features are zero (ablation A-L).
     """
     left = lexicon["left"].get(candidate["left"], 0)
     right = lexicon["right"].get(candidate["right"], 0)
@@ -159,6 +160,8 @@ def lexical_features(lexicon, row, candidate, exclude_self=False, use_rules=True
         # Otherwise "seen in training" would mark every training gold and nothing at evaluation time.
         left -= candidate["left"] == row["left"]
         right -= candidate["right"] == row["right"]
+    if not use_counts:
+        left = right = 0
     features = [math.log1p(left), math.log1p(right), float(left > 0), float(right > 0), math.log1p(rule)]
     if lexicon.get("external"):
         features += [float(candidate["kosha_left"]), float(candidate["kosha_right"])]
@@ -180,8 +183,9 @@ class LinearBaseline:
     The strongest non-neural comparison for the feature head: same inputs, no Transformer.
     """
 
-    def __init__(self, train, external=False, epochs=20, seed=7, neural=False):
+    def __init__(self, train, external=False, epochs=20, seed=7, neural=False, use_rules=True, use_counts=True):
         import torch
+        self.use_rules, self.use_counts = use_rules, use_counts
         with torch.random.fork_rng():  # do not reset the caller's random state
             torch.manual_seed(seed)
             self._fit(train, external, epochs, seed, neural)
@@ -192,7 +196,7 @@ class LinearBaseline:
         self.linear = torch.nn.Linear(feature_count(self.lexicon), 1)
         optimizer = torch.optim.AdamW(self.linear.parameters(), lr=0.01)
         rows = [r for r in train if r["gold_indices"]]
-        features = [torch.tensor([lexical_features(self.lexicon, r, c, exclude_self=True) for c in r["candidates"]]) for r in rows]
+        features = [torch.tensor([lexical_features(self.lexicon, r, c, True, self.use_rules, self.use_counts) for c in r["candidates"]]) for r in rows]
         for epoch in range(epochs):
             order = list(range(len(rows)))
             random.Random(seed + epoch).shuffle(order)
@@ -210,7 +214,7 @@ class LinearBaseline:
         if not row["candidates"]:
             return []
         with torch.no_grad():
-            values = self.linear(torch.tensor([lexical_features(self.lexicon, row, c) for c in row["candidates"]])).squeeze(-1).tolist()
+            values = self.linear(torch.tensor([lexical_features(self.lexicon, row, c, False, self.use_rules, self.use_counts) for c in row["candidates"]])).squeeze(-1).tolist()
         return [v - 1e-3 * boundary_long_vowels(c) for v, c in zip(values, row["candidates"])]
 
 
