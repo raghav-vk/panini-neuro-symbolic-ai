@@ -1,13 +1,16 @@
-# Project Pāṇini: A Neuro-Symbolic Sanskrit Sandhi Experiment
+# Project Pāṇini: Neuro-Symbolic Sanskrit AI
 
-This repository builds a small, reproducible neuro-symbolic system for
-Sanskrit sandhi splitting. Typed rules derived from Pāṇini's grammar generate
-candidate analyses with proof traces, and a neural model ranks them. The
-first paper targets external vowel-sandhi splitting.
+Project Pāṇini aims to codify Pāṇini's grammar as typed, executable rules
+and pair it with small neural models that choose among the rules' outputs,
+with calibrated confidence. The goal is high accuracy with far fewer
+parameters and far less compute than large language models. The core will
+work in Sanskrit, with interfaces added for Indian languages first, then
+English and other languages.
 
-The long-term aim is a Sanskrit-centred engine with interfaces to Indian
-languages, then English and other languages. The first paper claims none of
-that. It is not a complete Sanskrit language model, a translator or a
+The first step, and the subject of the first paper, is external
+vowel-sandhi splitting. Typed rules generate candidate analyses with proof
+traces, and a neural model ranks them. The paper claims only that. The
+system is not yet a complete Sanskrit language model, a translator or a
 universally correct grammar engine.
 
 ## Status
