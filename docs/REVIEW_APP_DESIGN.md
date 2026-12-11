@@ -131,6 +131,21 @@ A task generator refuses any item on the list, and a test checks this on
 every build. Task sets are built only from training splits and the
 unassigned pool.
 
+**Exception: the sealed gold track (decided 2026-12-11).** The project
+owner decided that the gold set's main pass runs here
+([gold-set plan §7](GOLD_SET_PLAN.md#7-reviewers-the-sealed-gold-track)).
+Gold items stay on the exclusion list for every ordinary task set, control
+set, export and retraining run. They appear only in a separate track, under
+these conditions:
+- only qualified contributors can join it;
+- each item gets three blind answers;
+- answers are stored apart from public exports until the set is frozen;
+- items are never used as controls or for stage 2 routing;
+- points are awarded at the freeze.
+
+The build test checks both directions: no gold item in an ordinary task
+set, and no non-gold item in the gold track.
+
 ## 8. Licensing and Privacy
 
 - **DCS text.** CC BY 4.0: it may be shown with attribution on every page.
