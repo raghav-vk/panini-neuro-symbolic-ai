@@ -28,10 +28,16 @@ that changes a step's status.
    and the gold set.
 3. ⏸️ **Expert review: text reader.** The 200-example silver sample (#67)
    and the Tier 1 naturalness sample.
-4. ⏭️ **Gold test set.** The silver test set is spent (four uses). The paper
-   needs an untouched, expert-verified test set
-   ([plan](GOLD_SET_PLAN.md), #63). It starts with the 30-item pilot (#69),
-   which needs both reviewers.
+4. 🔄 **Gold test set.** The silver test set is spent (four uses). The paper
+   needs an untouched, verified test set
+   ([plan v2](GOLD_SET_PLAN.md), #63). The plan was decided on 11 December:
+   - 600 items, plus 30 for the pilot;
+   - the main pass as an open call in a sealed track of the review app,
+     with the grammarian adjudicating;
+   - the missing rule families added first.
+
+   The rules, the extractor and the sampler can start now. The main pass
+   waits on pilot-1 and the stage 1 app.
 5. ⏸️ **ashtadhyayi.com licence.** The February 2024 email says free products
    only, which conflicts with Vidyut's MIT note. Settle it before any
    release that includes material derived from ashtadhyayi.com. Waiting on
@@ -52,7 +58,9 @@ The first paper's claim rests on sandhi splitting
 | Expert review of the 18 rules | ⏸️ | Grammarian (#65, #66) | [review packet](../data/reviews/REVIEW_PACKET.md) |
 | 25-rule reviewed inventory (gate B) | 🕓 | Rule review; 18 drafts exist, 25 needed | [rule guide](guides/RULE_AUTHORING_GUIDE.md) |
 | Silver sample review | ⏸️ | Text reader (#67), grammarian (#68) | [reviewer guide](../data/reviews/README.md) |
-| Gold test set: pilot, main pass, adjudication | ⏭️ then ⏸️ | Both reviewers (#69, #70, #71) | [gold-set plan](GOLD_SET_PLAN.md) |
+| Missing vowel-sandhi families (pūrvarūpa, ayādi, 8.3.19) to reach about 25 rules | ⏭️ | — (drafted from non-reserve data; the grammarian reviews them with #65) | [gold-set plan §4](GOLD_SET_PLAN.md#4-rules-before-items) |
+| Gold set: extractor, enumerator, sampler (630 items, sealed) | ⏭️ | The rule freeze, for the candidates | [gold-set plan §10](GOLD_SET_PLAN.md#10-order-of-work) |
+| Gold set: pilot, main pass, adjudication | ⏸️ | The stage 1 app with the sealed gold track; the grammarian | [gold-set plan §7](GOLD_SET_PLAN.md#7-reviewers-the-sealed-gold-track) |
 | Phase 2: inflected left words | 🕓 | A morphological generator; the gold set covers it | #64, [protocol §9.5](EXPERIMENT_PROTOCOL.md#95-right-word-holdout-amendment-02) |
 | Data-efficiency curves and ablations of paper §10.2 and §10.3 | 🔄 pre-registered (0.11), dev only | Merge of the plan, then about three hours of CPU; B3 (no hard constraint) deferred | [plan](DATA_EFFICIENCY_ABLATION_PLAN.md) |
 | Blinded expert evaluation of 200 outputs | 🕓 | Gold set and reviewers | [protocol §17](EXPERIMENT_PROTOCOL.md#17-expert-evaluation) |
@@ -113,7 +121,7 @@ The first paper's claim rests on sandhi splitting
 | Review app design | ✅ | [design](REVIEW_APP_DESIGN.md) |
 | Stage 0 pilot, round pilot-1 | 🔄 0.10 | Extended: no valid hand-ins by 1 December, so re-opened with the same items and criteria; closes 8 January 2027; results PR opens automatically |
 | Decisions for stage 1: audience, contribution licence, hosting, name | ⏸️ | Project owner ([design §10](REVIEW_APP_DESIGN.md#10-decisions-needed)) |
-| Stage 1: hosted app | 🕓 | Only if the pilot meets its criteria |
+| Stage 1: hosted app | 🕓 | Only if the pilot meets its criteria. It now also carries the sealed gold track ([design §7](REVIEW_APP_DESIGN.md#7-protecting-the-evaluation-data)) |
 | Stage 2: route items by model confidence | 🕓 | After stage 1 |
 
 ## Housekeeping
