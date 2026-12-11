@@ -78,3 +78,7 @@ little there:
    Of these, 26 are vowel rules or vowel non-applications; the other 5 are
    v1's consonant, nasal and visarga probes. Should gate B's count be
    revised, or should it count only the vowel inventory?
+6. **a + ṛ in hiatus.** The extractor trial (#116), on training chapters,
+   found *rathaṃtarasyā ṛcam*: a + ṛ left unfused, with the a lengthened.
+   This may be 6.1.128 (*ṛty akaḥ*) or a Vedic usage. Neither the rules nor
+   the enumerator's table encode it. Should one of them?
