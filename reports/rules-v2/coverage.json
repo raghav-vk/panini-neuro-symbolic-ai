@@ -1,0 +1,501 @@
+{
+  "chapters_read": 15633,
+  "excluded": "gold reserve and stage 3 dev/test chapters",
+  "families": {
+    "a/i/u/ṛ": {
+      "junctions": 193866,
+      "development_sandhi.jsonl": 0.9792279203160946,
+      "development_sandhi_v2.jsonl": 0.9792279203160946
+    },
+    "au": {
+      "junctions": 1741,
+      "development_sandhi.jsonl": 0.0,
+      "development_sandhi_v2.jsonl": 0.9379666858127513
+    },
+    "e": {
+      "junctions": 1603,
+      "development_sandhi.jsonl": 0.0,
+      "development_sandhi_v2.jsonl": 0.5015595757953837
+    },
+    "a/i/u/ṛ (dual)": {
+      "junctions": 32,
+      "development_sandhi.jsonl": 0.0,
+      "development_sandhi_v2.jsonl": 0.0
+    },
+    "o": {
+      "junctions": 28,
+      "development_sandhi.jsonl": 0.0,
+      "development_sandhi_v2.jsonl": 0.9285714285714286
+    },
+    "e (dual)": {
+      "junctions": 6,
+      "development_sandhi.jsonl": 0.0,
+      "development_sandhi_v2.jsonl": 0.0
+    },
+    "ai": {
+      "junctions": 3,
+      "development_sandhi.jsonl": 0.0,
+      "development_sandhi_v2.jsonl": 0.0
+    }
+  },
+  "uncovered_examples": {
+    "a/i/u/ṛ": [
+      [
+        "asi + iti = 'sIti",
+        282
+      ],
+      [
+        "asmi + iti = 'smIti",
+        98
+      ],
+      [
+        "anubrUhi + iti = 'nubrUhIti",
+        62
+      ],
+      [
+        "na + id = net",
+        49
+      ],
+      [
+        "asi + iti = 'sIty",
+        49
+      ],
+      [
+        "asi + indrAya = 'sIndrAya",
+        42
+      ],
+      [
+        "aTa + u = 'To",
+        41
+      ],
+      [
+        "asti + iti = 'stIti",
+        31
+      ],
+      [
+        "api + evam = 'pyevaM",
+        28
+      ],
+      [
+        "raseRa + eva = rasenEva",
+        27
+      ],
+      [
+        "api + iha = 'pIha",
+        26
+      ],
+      [
+        "api + aTa = 'pyaTa",
+        25
+      ],
+      [
+        "adya + api = 'dyApi",
+        24
+      ],
+      [
+        "api + atra = 'pyatra",
+        21
+      ],
+      [
+        "api + ayam = 'pyayaM",
+        21
+      ],
+      [
+        "anATapiRqadasya + ArAme = 'nATapiRqadasyArAme",
+        20
+      ],
+      [
+        "tvA + aham = tvAmahaM",
+        19
+      ],
+      [
+        "api + asya = 'pyasya",
+        18
+      ],
+      [
+        "atra + eva = 'trEva",
+        17
+      ],
+      [
+        "na + id = nen",
+        15
+      ],
+      [
+        "viSvA + id = viSvet",
+        15
+      ],
+      [
+        "api + Aha = 'pyAha",
+        15
+      ],
+      [
+        "su + UtayaH = suUtayo",
+        15
+      ],
+      [
+        "astu + iti = 'stviti",
+        14
+      ],
+      [
+        "asti + aviditam = 'styaviditaM",
+        14
+      ]
+    ],
+    "au": [
+      [
+        "asO + iti = 'sAviti",
+        7
+      ],
+      [
+        "asO + eva = 'sAveva",
+        7
+      ],
+      [
+        "agnO + ADAH = 'gnAvADA",
+        5
+      ],
+      [
+        "agnO + arucO = 'gnAvarucO",
+        3
+      ],
+      [
+        "amarO + iva = 'marAviva",
+        3
+      ],
+      [
+        "agnO + ADAH = 'gnAvADAH",
+        3
+      ],
+      [
+        "naO + Aropya = nAvyAropya",
+        2
+      ],
+      [
+        "asO + otkarikaH = 'sAvotkariko",
+        2
+      ],
+      [
+        "surucO + uttamaH = surucyAmuttamo",
+        1
+      ],
+      [
+        "smftO + aNgirasaH = smftyAmaNgirasaH",
+        1
+      ],
+      [
+        "asO + ekaviMSaH = 'sAvekaviMSo",
+        1
+      ],
+      [
+        "asO + anuttarAm = 'sAvanuttarAM",
+        1
+      ],
+      [
+        "agnO + upaveSyate = 'gnAvupaveSyate",
+        1
+      ],
+      [
+        "asO + upakuSaH = 'sAvupakuSaH",
+        1
+      ],
+      [
+        "kawaMkaweryO + aTa = kawaNkaweryAvaTa",
+        1
+      ],
+      [
+        "asO + aRImARqavyaH = 'sAvaRImARqavya",
+        1
+      ],
+      [
+        "asO + aDunA = 'sAvaDunA",
+        1
+      ],
+      [
+        "asO + uttaNkaH = 'sAvuttaNko",
+        1
+      ],
+      [
+        "snAyO + amlaH = snAyvAmamlo",
+        1
+      ],
+      [
+        "asO + asO = 'sAvasO",
+        1
+      ],
+      [
+        "asADO + aDomuKe = 'sADAvaDomuKe",
+        1
+      ],
+      [
+        "agnO + anile = 'gnAvanile",
+        1
+      ],
+      [
+        "asO + anantasIraH = 'sAvanantasIraH",
+        1
+      ],
+      [
+        "surucO + uttamaH = surucyAmuttamaH",
+        1
+      ],
+      [
+        "agnO + api = 'gnAvapi",
+        1
+      ]
+    ],
+    "e": [
+      [
+        "te + anaGEH = tavAnaGa",
+        61
+      ],
+      [
+        "te + eva = tavEva",
+        58
+      ],
+      [
+        "te + api = tavApi",
+        41
+      ],
+      [
+        "te + AtmajaH = tavAtmajaH",
+        19
+      ],
+      [
+        "te + idam = tavedaM",
+        19
+      ],
+      [
+        "te + aham = tavAhaM",
+        17
+      ],
+      [
+        "te + adya = tavAdya",
+        17
+      ],
+      [
+        "te + agratas = tavAgrataH",
+        11
+      ],
+      [
+        "te + asti = tavAsti",
+        10
+      ],
+      [
+        "te + Ipsitam = tavepsitam",
+        9
+      ],
+      [
+        "te + antikam = tavAntikam",
+        9
+      ],
+      [
+        "te + anena = tavAnena",
+        7
+      ],
+      [
+        "te + aham = tavAham",
+        7
+      ],
+      [
+        "te + iha = taveha",
+        7
+      ],
+      [
+        "te + asmi = tavAsmi",
+        6
+      ],
+      [
+        "te + etat = tavEtat",
+        6
+      ],
+      [
+        "te + iti = taveti",
+        6
+      ],
+      [
+        "te + iyam = taveyaM",
+        6
+      ],
+      [
+        "te + eza = tavEza",
+        6
+      ],
+      [
+        "svAyamBuve + antare = svAyaMBuve'ntare",
+        6
+      ],
+      [
+        "te + Atmajam = tavAtmajam",
+        6
+      ],
+      [
+        "te + arTAya = tavArTAya",
+        6
+      ],
+      [
+        "te + acyutEH = tavAcyuta",
+        6
+      ],
+      [
+        "te + astu = tavAstu",
+        5
+      ],
+      [
+        "te + aDunA = tavADunA",
+        5
+      ]
+    ],
+    "a/i/u/ṛ (dual)": [
+      [
+        "dyAvApfTivI + iti = dyAvApfTivIty",
+        2
+      ],
+      [
+        "rodasI + ime = rodasIme",
+        2
+      ],
+      [
+        "kawU + aNgaH = kawvaNgo",
+        1
+      ],
+      [
+        "akziRI + iva = akziRIva",
+        1
+      ],
+      [
+        "dAruRI + uBayatas = dAruRyuBayato",
+        1
+      ],
+      [
+        "upavatI + agriyavatI = upavatyagriyavatI",
+        1
+      ],
+      [
+        "vAstozpatI + iti = vAstozpatIti",
+        1
+      ],
+      [
+        "karmaRI + atra = karmARyatra",
+        1
+      ],
+      [
+        "munI + ISvaram = munISvaram",
+        1
+      ],
+      [
+        "SumBanI + iti = SumBanIti",
+        1
+      ],
+      [
+        "urU + iti = urviti",
+        1
+      ],
+      [
+        "prataraRI + iha = prataraRIha",
+        1
+      ],
+      [
+        "dampatI + iva = dampatIva",
+        1
+      ],
+      [
+        "rodasI + iva = rodasIva",
+        1
+      ],
+      [
+        "rahasI + ekAntam = rahasyekAntam",
+        1
+      ],
+      [
+        "maRI + iva = maRIva",
+        1
+      ],
+      [
+        "hetumatI + arTavanti = hetumantyarTavanti",
+        1
+      ],
+      [
+        "suraBI + uttaraRaH = suraByuttaraRo",
+        1
+      ],
+      [
+        "DenumatI + iti = DenumatIty",
+        1
+      ],
+      [
+        "zazwI + eva = zazwyeva",
+        1
+      ],
+      [
+        "karmaRI + asya = karmARyasya",
+        1
+      ],
+      [
+        "patnI + iva = patnIva",
+        1
+      ],
+      [
+        "bAhU + A = bAhavA",
+        1
+      ],
+      [
+        "upaDI + iva = upaDIva",
+        1
+      ],
+      [
+        "praDI + iva = praDIva",
+        1
+      ]
+    ],
+    "o": [
+      [
+        "go + aSvAnAm = goaSvAnAM",
+        1
+      ],
+      [
+        "sADo + asmi = sADvyasmi",
+        1
+      ]
+    ],
+    "ai": [
+      [
+        "parasmE + iti = parAyeti",
+        1
+      ],
+      [
+        "E + O = EO",
+        1
+      ],
+      [
+        "vE + enAm = vA",
+        1
+      ]
+    ],
+    "e (dual)": [
+      [
+        "jaNGe + aBipUjye = jaNGe'BipUjye",
+        1
+      ],
+      [
+        "nayane + aBipUjye = nayane'BipUjye",
+        1
+      ],
+      [
+        "te + anyonyam = te'nyonyaM",
+        1
+      ],
+      [
+        "dve + aNgulI = dve'NgulI",
+        1
+      ],
+      [
+        "kurvAte + atas = kurvAte'to",
+        1
+      ],
+      [
+        "dve + aTavA = dve'TavA",
+        1
+      ]
+    ]
+  }
+}

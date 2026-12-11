@@ -1,0 +1,89 @@
+{"expected": null, "left": "a", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-001", "tags": []}
+{"expected": null, "left": "a", "reason": "blocked prerequisite", "right": "a", "rule_id": "SDH-001", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-001", "tags": ["pada_boundary"]}
+{"expected": null, "left": "i", "reason": "missing pada boundary", "right": "i", "rule_id": "SDH-002", "tags": []}
+{"expected": null, "left": "i", "reason": "blocked prerequisite", "right": "i", "rule_id": "SDH-002", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "i", "rule_id": "SDH-002", "tags": ["pada_boundary"]}
+{"expected": null, "left": "a", "reason": "missing pada boundary", "right": "i", "rule_id": "SDH-003", "tags": []}
+{"expected": null, "left": "a", "reason": "blocked prerequisite", "right": "i", "rule_id": "SDH-003", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "i", "rule_id": "SDH-003", "tags": ["pada_boundary"]}
+{"expected": null, "left": "a", "reason": "missing pada boundary", "right": "u", "rule_id": "SDH-004", "tags": []}
+{"expected": null, "left": "a", "reason": "blocked prerequisite", "right": "u", "rule_id": "SDH-004", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "u", "rule_id": "SDH-004", "tags": ["pada_boundary"]}
+{"expected": null, "left": "i", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-005", "tags": []}
+{"expected": null, "left": "i", "reason": "blocked prerequisite", "right": "a", "rule_id": "SDH-005", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-005", "tags": ["pada_boundary"]}
+{"expected": null, "left": "u", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-006", "tags": []}
+{"expected": null, "left": "u", "reason": "blocked prerequisite", "right": "a", "rule_id": "SDH-006", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-006", "tags": ["pada_boundary"]}
+{"expected": null, "left": "t", "reason": "missing pada boundary", "right": "c", "rule_id": "SDH-007", "tags": []}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "c", "rule_id": "SDH-007", "tags": ["pada_boundary"]}
+{"expected": null, "left": "t", "reason": "missing pada boundary", "right": "l", "rule_id": "SDH-008", "tags": []}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "l", "rule_id": "SDH-008", "tags": ["pada_boundary"]}
+{"expected": null, "left": "m", "reason": "missing pada boundary", "right": "k", "rule_id": "SDH-009", "tags": []}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "k", "rule_id": "SDH-009", "tags": ["pada_boundary"]}
+{"expected": null, "left": "m", "reason": "missing pada boundary", "right": "t", "rule_id": "SDH-010", "tags": []}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "t", "rule_id": "SDH-010", "tags": ["pada_boundary"]}
+{"expected": null, "left": "H", "reason": "missing pada boundary", "right": "ta", "rule_id": "SDH-011", "tags": ["right_second_not_sibilant"]}
+{"expected": null, "left": "H", "reason": "unknown prerequisite", "right": "ta", "rule_id": "SDH-011", "tags": ["pada_boundary"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "ta", "rule_id": "SDH-011", "tags": ["pada_boundary", "right_second_not_sibilant"]}
+{"expected": null, "left": "I", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-012", "tags": ["left_pragrhya"]}
+{"expected": null, "left": "I", "reason": "unknown prerequisite", "right": "a", "rule_id": "SDH-012", "tags": ["pada_boundary"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-012", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "a", "reason": "missing pada boundary", "right": "e", "rule_id": "SDH-013", "tags": []}
+{"expected": null, "left": "a", "reason": "blocked prerequisite", "right": "e", "rule_id": "SDH-013", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "e", "rule_id": "SDH-013", "tags": ["pada_boundary"]}
+{"expected": null, "left": "a", "reason": "missing pada boundary", "right": "o", "rule_id": "SDH-014", "tags": []}
+{"expected": null, "left": "a", "reason": "blocked prerequisite", "right": "o", "rule_id": "SDH-014", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "o", "rule_id": "SDH-014", "tags": ["pada_boundary"]}
+{"expected": null, "left": "u", "reason": "missing pada boundary", "right": "u", "rule_id": "SDH-015", "tags": []}
+{"expected": null, "left": "u", "reason": "blocked prerequisite", "right": "u", "rule_id": "SDH-015", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "u", "rule_id": "SDH-015", "tags": ["pada_boundary"]}
+{"expected": null, "left": "a", "reason": "missing pada boundary", "right": "f", "rule_id": "SDH-016", "tags": []}
+{"expected": null, "left": "a", "reason": "blocked prerequisite", "right": "f", "rule_id": "SDH-016", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "f", "rule_id": "SDH-016", "tags": ["pada_boundary"]}
+{"expected": null, "left": "i", "reason": "missing pada boundary", "right": "e", "rule_id": "SDH-017", "tags": []}
+{"expected": null, "left": "i", "reason": "blocked prerequisite", "right": "e", "rule_id": "SDH-017", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "e", "rule_id": "SDH-017", "tags": ["pada_boundary"]}
+{"expected": null, "left": "u", "reason": "missing pada boundary", "right": "e", "rule_id": "SDH-018", "tags": []}
+{"expected": null, "left": "u", "reason": "blocked prerequisite", "right": "e", "rule_id": "SDH-018", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "e", "rule_id": "SDH-018", "tags": ["pada_boundary"]}
+{"expected": null, "left": "e", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-019", "tags": []}
+{"expected": null, "left": "e", "reason": "blocked prerequisite", "right": "a", "rule_id": "SDH-019", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-019", "tags": ["pada_boundary"]}
+{"expected": null, "left": "o", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-020", "tags": []}
+{"expected": null, "left": "o", "reason": "blocked prerequisite", "right": "a", "rule_id": "SDH-020", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-020", "tags": ["pada_boundary"]}
+{"expected": null, "left": "e", "reason": "missing pada boundary", "right": "A", "rule_id": "SDH-021", "tags": []}
+{"expected": null, "left": "e", "reason": "blocked prerequisite", "right": "A", "rule_id": "SDH-021", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "A", "rule_id": "SDH-021", "tags": ["pada_boundary"]}
+{"expected": null, "left": "e", "reason": "missing pada boundary", "right": "A", "rule_id": "SDH-022", "tags": []}
+{"expected": null, "left": "e", "reason": "blocked prerequisite", "right": "A", "rule_id": "SDH-022", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "A", "rule_id": "SDH-022", "tags": ["pada_boundary"]}
+{"expected": null, "left": "E", "reason": "missing pada boundary", "right": "u", "rule_id": "SDH-023", "tags": []}
+{"expected": null, "left": "E", "reason": "blocked prerequisite", "right": "u", "rule_id": "SDH-023", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "u", "rule_id": "SDH-023", "tags": ["pada_boundary"]}
+{"expected": null, "left": "E", "reason": "missing pada boundary", "right": "u", "rule_id": "SDH-024", "tags": []}
+{"expected": null, "left": "E", "reason": "blocked prerequisite", "right": "u", "rule_id": "SDH-024", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "u", "rule_id": "SDH-024", "tags": ["pada_boundary"]}
+{"expected": null, "left": "o", "reason": "missing pada boundary", "right": "A", "rule_id": "SDH-025", "tags": []}
+{"expected": null, "left": "o", "reason": "blocked prerequisite", "right": "A", "rule_id": "SDH-025", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "A", "rule_id": "SDH-025", "tags": ["pada_boundary"]}
+{"expected": null, "left": "o", "reason": "missing pada boundary", "right": "A", "rule_id": "SDH-026", "tags": []}
+{"expected": null, "left": "o", "reason": "blocked prerequisite", "right": "A", "rule_id": "SDH-026", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "A", "rule_id": "SDH-026", "tags": ["pada_boundary"]}
+{"expected": null, "left": "O", "reason": "missing pada boundary", "right": "i", "rule_id": "SDH-027", "tags": []}
+{"expected": null, "left": "O", "reason": "blocked prerequisite", "right": "i", "rule_id": "SDH-027", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "i", "rule_id": "SDH-027", "tags": ["pada_boundary"]}
+{"expected": null, "left": "O", "reason": "missing pada boundary", "right": "i", "rule_id": "SDH-028", "tags": []}
+{"expected": null, "left": "O", "reason": "blocked prerequisite", "right": "i", "rule_id": "SDH-028", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "i", "rule_id": "SDH-028", "tags": ["pada_boundary"]}
+{"expected": null, "left": "e", "reason": "missing pada boundary", "right": "A", "rule_id": "SDH-029", "tags": ["left_pragrhya"]}
+{"expected": null, "left": "e", "reason": "unknown prerequisite", "right": "A", "rule_id": "SDH-029", "tags": ["pada_boundary"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "A", "rule_id": "SDH-029", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "U", "reason": "missing pada boundary", "right": "a", "rule_id": "SDH-030", "tags": ["left_pragrhya"]}
+{"expected": null, "left": "U", "reason": "unknown prerequisite", "right": "a", "rule_id": "SDH-030", "tags": ["pada_boundary"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "a", "rule_id": "SDH-030", "tags": ["pada_boundary", "left_pragrhya"]}
+{"expected": null, "left": "I", "reason": "missing pada boundary", "right": "A", "rule_id": "SDH-031", "tags": ["left_pragrhya"]}
+{"expected": null, "left": "I", "reason": "unknown prerequisite", "right": "A", "rule_id": "SDH-031", "tags": ["pada_boundary"]}
+{"expected": null, "left": "x", "reason": "nonmatching boundary", "right": "A", "rule_id": "SDH-031", "tags": ["pada_boundary", "left_pragrhya"]}
