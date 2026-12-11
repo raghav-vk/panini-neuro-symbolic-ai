@@ -6,7 +6,8 @@ See [Quick Start](../QUICKSTART.md) for commands in execution order.
 
 | Utility | Purpose |
 | --- | --- |
-| `build_development_rules.py` | Generate 18 narrow draft rules, negative checks and the expert review packet |
+| `build_development_rules.py` | Generate the frozen 18 v1 draft rules and the 31-rule v2 inventory, their negative checks and review packets; v1 rebuilds byte-identically |
+| `audit_rule_coverage.py` | Rule coverage of attested vowel junctions in DCS fused words, stage 3 train chapters only (never the gold reserve or stage 3 dev/test) |
 | `convert_dcs.py` | Verify archive identity, decode primitive data without pickle execution, quarantine failures |
 | `extract_dcs_boundaries.py` | Align DCS lemmas to attested surfaces as silver external vowel-sandhi examples, without consulting rules |
 | `prepare_expert_review.py` | Write the committed silver-sample review items, overlap IDs, uncovered examples and grammarian checks to `data/reviews/` |
