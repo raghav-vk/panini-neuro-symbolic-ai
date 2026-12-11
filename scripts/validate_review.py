@@ -114,15 +114,15 @@ def main():
     a.add_argument("--ids", type=Path, help="JSON list of the item IDs this reviewer was given")
     r = sub.add_parser("rules")
     r.add_argument("rules", type=Path)
-    r.add_argument("queue", type=Path)
+    r.add_argument("queue", type=Path, nargs="+", help="one or more queue files; together they must cover every rule")
     args = parser.parse_args()
     if args.kind == "answers":
         ids = json.loads(args.ids.read_text(encoding="utf-8")) if args.ids else None
         errors = check_answers(read_jsonl(args.items), read_jsonl(args.answers), ids)
         target = args.answers
     else:
-        errors = check_rules(read_jsonl(args.rules), read_jsonl(args.queue))
-        target = args.queue
+        errors = check_rules(read_jsonl(args.rules), [row for q in args.queue for row in read_jsonl(q)])
+        target = ", ".join(str(q) for q in args.queue)
     for error in errors:
         print(error)
     if errors:

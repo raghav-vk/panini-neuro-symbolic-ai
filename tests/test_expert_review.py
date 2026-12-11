@@ -96,3 +96,19 @@ def test_verify_worksheet_embeds_only_selected_items(tmp_path):
     page = output.read_text(encoding="utf-8")
     assert "__REVIEW_DATA__" not in page and "__REVIEW_CONFIG__" not in page
     assert page.count('"item_id"') == 50 and '"answers_name": "x.jsonl"' in page
+
+
+def test_v1_and_v2_queues_validate_together(tmp_path):
+    good = {"decision": "approve", "scope_correct": True, "examples_correct": True,
+            "exceptions_complete": True, "precedence_correct": True, "notes": "", **SIGNED}
+    files = []
+    for name in ("rule_queue.template.jsonl", "rule_queue_v2_additions.template.jsonl"):
+        rows = [{**row, **good} for row in read_jsonl(REVIEWS / name)]
+        path = tmp_path / name
+        path.write_text("".join(json.dumps(r) + "\n" for r in rows))
+        files.append(str(path))
+    run = lambda *queues: subprocess.run([sys.executable, str(ROOT / "scripts/validate_review.py"), "rules",
+                                          str(ROOT / "data/rules/development_sandhi_v2.jsonl"), *queues],
+                                         capture_output=True, text=True)
+    assert run(*files).returncode == 0
+    assert "rules without a review" in run(files[1]).stdout
