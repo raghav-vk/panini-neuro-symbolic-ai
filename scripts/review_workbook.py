@@ -479,8 +479,8 @@ def import_rlcd(args):
             errors.append(f"Simplifications {row['No.']}: no priority")
         notes.append(f"| {row['No.']} | {row['Known simplification']} | {row['Priority (1 = lift first)']} | {row['Note']} |")
 
-    for error in errors:
-        print(error)
+    for problem in errors:
+        print(problem)
     if errors:
         raise SystemExit(f"{args.workbook}: {len(errors)} problems; nothing was written")
     if args.dry_run:
