@@ -1,7 +1,7 @@
 # Proof-Carrying External Vowel-Sandhi Splitting with Typed Pāṇinian Rules and a Tiny Transformer
 
-**Author:** Raghavendra V. Karnam
-**Working manuscript version:** 0.6, November 2026
+**Authors:** Raghavendra V. Karnam, Haridas Radhakrishnan, Karthik Dinesh, Divakar Ramgopal
+**Working manuscript version:** 0.6, revised December 2026
 **Repository:** https://github.com/raghav-vk/panini-neuro-symbolic-ai
 **Status:** Runnable development system. The sandhi independent-corpus
 evaluation is pending. The pre-registered extension of Section 12 is complete:
@@ -667,6 +667,25 @@ bootstrap intervals of the seed mean):
   test (descriptive).
 
 Full results: `reports/pretraining-v1/test/TEST_RESULTS.md`.
+
+**A larger encoder (development data only).** After the test run, a
+19.3M-parameter encoder (size M: width 512, 6 layers) was pretrained on P-A
+with the same objectives and compared with the encoder above (size S) on the
+988 dev examples. The settings and both hypotheses were pre-registered before
+any M result (pretraining plan section 8.1). Each M seed is paired with the S
+encoder of the same seed; intervals are source-group bootstrap intervals of
+the seed mean.
+
+| Hypothesis (dev top-1, words scored alone) | M, seeds 7 / 11 / 19 | S, seeds 7 / 11 / 19 | Mean M − S [95% CI] | Verdict |
+| --- | --- | --- | --- | --- |
+| H-M1: kosha + neural score | 0.962 / 0.961 / 0.957 | 0.950 / 0.952 / 0.956 | +0.007 [+0.001, +0.012] | Holds |
+| H-M2: neural score, no kosha | 0.939 / 0.935 / 0.937 | 0.925 / 0.926 / 0.929 | +0.010 [+0.004, +0.017] | Holds |
+
+Both hypotheses hold, so size M is the encoder for later work. The gain is
+small: about 7 items in 988 with the kosha and about 10 without it. H-M1
+holds narrowly; for seed 19 the two sizes differ by one item net. The silver
+test set was not used again, so a claim about size M on test waits for the
+gold set. Full results: `reports/pretraining-v1/DEV_RESULTS.md`, section 4.
 
 ### 11.4 Calibration and Abstention
 
