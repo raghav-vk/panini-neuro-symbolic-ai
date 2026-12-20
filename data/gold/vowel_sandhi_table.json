@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "status": "draft; section numbers and entries for the grammarian to check (docs/GOLD_SET_PLAN.md section 6)",
+  "purpose": "Rule-independent enumerator for the gold-set worksheet: every split whose final and initial vowel could give the fused letters, so each item has real alternatives besides the DCS proposal. It is coded separately from data/rules and is never used to score a system.",
+  "source": "Classical external vowel sandhi as tabulated in W. D. Whitney, Sanskrit Grammar (2nd ed., 1889), sections 126-135 (public domain). Vedic-only and lexical exceptions are left out.",
+  "encoding": "SLP1. Each entry: left final vowels, right initial vowels, and the fused junction letters. right_kept true means the right vowel is written after the output (as in y + a); false means it is absorbed (as in a + a -> A).",
+  "entries": [
+    {
+      "left": [
+        "a",
+        "A"
+      ],
+      "right": [
+        "a",
+        "A"
+      ],
+      "output": "A",
+      "right_kept": false,
+      "note": "126: like vowels merge long"
+    },
+    {
+      "left": [
+        "i",
+        "I"
+      ],
+      "right": [
+        "i",
+        "I"
+      ],
+      "output": "I",
+      "right_kept": false,
+      "note": "126"
+    },
+    {
+      "left": [
+        "u",
+        "U"
+      ],
+      "right": [
+        "u",
+        "U"
+      ],
+      "output": "U",
+      "right_kept": false,
+      "note": "126"
+    },
+    {
+      "left": [
+        "f",
+        "F"
+      ],
+      "right": [
+        "f",
+        "F"
+      ],
+      "output": "F",
+      "right_kept": false,
+      "note": "126"
+    },
+    {
+      "left": [
+        "a",
+        "A"
+      ],
+      "right": [
+        "i",
+        "I"
+      ],
+      "output": "e",
+      "right_kept": false,
+      "note": "127: guna"
+    },
+    {
+      "left": [
+        "a",
+        "A"
+      ],
+      "right": [
+        "u",
+        "U"
+      ],
+      "output": "o",
+      "right_kept": false,
+      "note": "127"
+    },
+    {
+      "left": [
+        "a",
+        "A"
+      ],
+      "right": [
+        "f",
+        "F"
+      ],
+      "output": "ar",
+      "right_kept": false,
+      "note": "127"
+    },
+    {
+      "left": [
+        "a",
+        "A"
+      ],
+      "right": [
+        "e",
+        "E"
+      ],
+      "output": "E",
+      "right_kept": false,
+      "note": "127: vrddhi"
+    },
+    {
+      "left": [
+        "a",
+        "A"
+      ],
+      "right": [
+        "o",
+        "O"
+      ],
+      "output": "O",
+      "right_kept": false,
+      "note": "127"
+    },
+    {
+      "left": [
+        "i",
+        "I"
+      ],
+      "right": [
+        "a",
+        "A",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "y",
+      "right_kept": true,
+      "note": "129: semivowel"
+    },
+    {
+      "left": [
+        "u",
+        "U"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "v",
+      "right_kept": true,
+      "note": "129"
+    },
+    {
+      "left": [
+        "f",
+        "F"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "r",
+      "right_kept": true,
+      "note": "129"
+    },
+    {
+      "left": [
+        "e"
+      ],
+      "right": [
+        "a"
+      ],
+      "output": "e'",
+      "right_kept": false,
+      "note": "135: initial a absorbed, written with avagraha"
+    },
+    {
+      "left": [
+        "o"
+      ],
+      "right": [
+        "a"
+      ],
+      "output": "o'",
+      "right_kept": false,
+      "note": "135"
+    },
+    {
+      "left": [
+        "e"
+      ],
+      "right": [
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "a",
+      "right_kept": true,
+      "note": "131-133: final e becomes a, hiatus (usual)"
+    },
+    {
+      "left": [
+        "e"
+      ],
+      "right": [
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "ay",
+      "right_kept": true,
+      "note": "131: ay retained (less usual)"
+    },
+    {
+      "left": [
+        "o"
+      ],
+      "right": [
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "a",
+      "right_kept": true,
+      "note": "131-133"
+    },
+    {
+      "left": [
+        "o"
+      ],
+      "right": [
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "av",
+      "right_kept": true,
+      "note": "131"
+    },
+    {
+      "left": [
+        "E"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "A",
+      "right_kept": true,
+      "note": "131-133: final ai becomes A, hiatus (usual)"
+    },
+    {
+      "left": [
+        "E"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "Ay",
+      "right_kept": true,
+      "note": "131"
+    },
+    {
+      "left": [
+        "O"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "Av",
+      "right_kept": true,
+      "note": "131: usual"
+    },
+    {
+      "left": [
+        "O"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "A",
+      "right_kept": true,
+      "note": "131-133"
+    },
+    {
+      "left": [
+        "I",
+        "U",
+        "e"
+      ],
+      "right": [
+        "a",
+        "A",
+        "i",
+        "I",
+        "u",
+        "U",
+        "f",
+        "F",
+        "e",
+        "E",
+        "o",
+        "O"
+      ],
+      "output": "",
+      "right_kept": true,
+      "left_kept": true,
+      "note": "138: pragrhya (dual -I, -U, -e and others) unchanged"
+    }
+  ]
+}
