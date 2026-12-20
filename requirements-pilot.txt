@@ -1,3 +1,5 @@
 # Community review round automation (scripts/pilot_round.py): Devanagari input and sealed hand-ins.
 vidyut==0.4.0
 cryptography>=42,<47
+# Excel review workbooks (scripts/review_workbook.py)
+openpyxl>=3.1,<4

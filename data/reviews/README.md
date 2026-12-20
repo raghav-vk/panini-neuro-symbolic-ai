@@ -86,6 +86,31 @@ exported file with "Resume from an exported answers file".
     python scripts/validate_review.py answers data/reviews/silver_sample.jsonl \
         data/reviews/silver_answers.grammarian.jsonl --ids data/reviews/silver_overlap_ids.json
 
+## Reviewing in Excel instead (no GitHub needed)
+
+A reviewer who prefers Excel gets one file by email and sends it back by email:
+
+| Review | Workbook | What comes back |
+| --- | --- | --- |
+| #67, the 200 silver items | `silver_text_reader.xlsx` | `silver_answers.text_reader.jsonl`, same format as the browser worksheet |
+| #78, RLCD checks, roots and stems | `rlcd_grammarian.xlsx` | the two tables in `data/rlcd/` with reviewed statuses, and `rlcd_grammarian_review.md` |
+
+The reviewer fills in the yellow cells only; the first sheet of each workbook
+has the instructions. The project owner builds the workbooks and transcribes
+the returned files (needs `pip install openpyxl`, and `vidyut` for Devanagari):
+
+    python scripts/review_workbook.py build-silver data/reviews/silver_sample.jsonl \
+        --output data/reviews/silver_text_reader.xlsx
+    python scripts/review_workbook.py import-silver data/reviews/silver_sample.jsonl RETURNED.xlsx \
+        --output data/reviews/silver_answers.text_reader.jsonl
+
+    python scripts/review_workbook.py build-rlcd --output data/reviews/rlcd_grammarian.xlsx
+    python scripts/review_workbook.py import-rlcd RETURNED.xlsx --dry-run
+
+`import-silver` runs the same checks as `validate_review.py`. `import-rlcd`
+writes nothing until every row has a verdict; drop `--dry-run` to update the
+tables, which ends the provisional acceptance.
+
 ## Task #65: the 18 draft rules
 
 1. Read `REVIEW_PACKET.md`. It gives each rule's sūtra, the subset of it we
