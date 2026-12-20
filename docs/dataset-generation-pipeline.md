@@ -5,7 +5,7 @@ This document outlines the end-to-end dataset creation pipeline for the Panini N
 Because the neural model acts as a semantic intent parser mapping English to Paninian Abstract Syntax Trees (AST), the training dataset requires rigorous alignment between English sentences and valid Paninian schemas.
 
 > **Status:** Draft design, not adopted; nothing here has been built. Reviewed
-> in `docs/RLCD_TRANSITION_PLAN.md` (draft amendment 0.7), section 3. Under
+> in `docs/RLCD_TRANSITION_PLAN.md` (amendment 0.7, adopted 2026-11-14), section 3. Under
 > that plan, dataset work starts on the Sanskrit side (stage 3): a small,
 > reviewed Tier 1 generator and DCS morphology. English pairs come in stage 4.
 > Three corrections apply throughout:

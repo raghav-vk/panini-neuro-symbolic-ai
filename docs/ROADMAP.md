@@ -5,7 +5,7 @@ across every plan in the project. The plans themselves keep the detail; this
 page links to them. For how the project got here, see
 [VERSIONS.md](VERSIONS.md).
 
-**Status as of 4 December 2026** (size M done: M becomes the encoder). Update this page in the same pull request
+**Status as of 9 December 2026** (housekeeping done; the 0.9 result is in the protocol). Update this page in the same pull request
 that changes a step's status.
 
 | Mark | Meaning |
@@ -28,10 +28,16 @@ that changes a step's status.
    and the gold set.
 3. ⏸️ **Expert review: text reader.** The 200-example silver sample (#67)
    and the Tier 1 naturalness sample.
-4. ⏭️ **Gold test set.** The silver test set is spent (four uses). The paper
-   needs an untouched, expert-verified test set
-   ([plan](GOLD_SET_PLAN.md), #63). It starts with the 30-item pilot (#69),
-   which needs both reviewers.
+4. 🔄 **Gold test set.** The silver test set is spent (four uses). The paper
+   needs an untouched, verified test set
+   ([plan v2](GOLD_SET_PLAN.md), #63). The plan was decided on 11 December:
+   - 600 items, plus 30 for the pilot;
+   - the main pass as an open call in a sealed track of the review app,
+     with the grammarian adjudicating;
+   - the missing rule families added first.
+
+   The rules, the extractor and the sampler can start now. The main pass
+   waits on pilot-1 and the stage 1 app.
 5. ⏸️ **ashtadhyayi.com licence.** The February 2024 email says free products
    only, which conflicts with Vidyut's MIT note. Settle it before any
    release that includes material derived from ashtadhyayi.com. Waiting on
@@ -52,13 +58,15 @@ The first paper's claim rests on sandhi splitting
 | Expert review of the 18 rules | ⏸️ | Grammarian (#65, #66) | [review packet](../data/reviews/REVIEW_PACKET.md) |
 | 25-rule reviewed inventory (gate B) | 🕓 | Rule review; 18 drafts exist, 25 needed | [rule guide](guides/RULE_AUTHORING_GUIDE.md) |
 | Silver sample review | ⏸️ | Text reader (#67), grammarian (#68) | [reviewer guide](../data/reviews/README.md) |
-| Gold test set: pilot, main pass, adjudication | ⏭️ then ⏸️ | Both reviewers (#69, #70, #71) | [gold-set plan](GOLD_SET_PLAN.md) |
+| Missing vowel-sandhi families (pūrvarūpa, ayādi, 8.3.19) to reach about 25 rules | ⏭️ | — (drafted from non-reserve data; the grammarian reviews them with #65) | [gold-set plan §4](GOLD_SET_PLAN.md#4-rules-before-items) |
+| Gold set: extractor, enumerator, sampler (630 items, sealed) | ⏭️ | The rule freeze, for the candidates | [gold-set plan §10](GOLD_SET_PLAN.md#10-order-of-work) |
+| Gold set: pilot, main pass, adjudication | ⏸️ | The stage 1 app with the sealed gold track; the grammarian | [gold-set plan §7](GOLD_SET_PLAN.md#7-reviewers-the-sealed-gold-track) |
 | Phase 2: inflected left words | 🕓 | A morphological generator; the gold set covers it | #64, [protocol §9.5](EXPERIMENT_PROTOCOL.md#95-right-word-holdout-amendment-02) |
 | Data-efficiency curves and ablations of paper §10.2 and §10.3 | ✅ 0.11, dev only | R-KN with 250 labels beats R-K with 9,066; rule IDs add nothing to ranking (H4 not supported). Gold set to replicate; B3 (no hard constraint) deferred | [results](../reports/data-efficiency-v1/DEV_RESULTS.md) |
 | Baseline B3: unconstrained generator, for the "no hard candidate constraint" ablation | 🕓 | Deferred by the project owner on 2026-12-09; needs its own pre-registration | [plan §1](DATA_EFFICIENCY_ABLATION_PLAN.md) |
 | Blinded expert evaluation of 200 outputs | 🕓 | Gold set and reviewers | [protocol §17](EXPERIMENT_PROTOCOL.md#17-expert-evaluation) |
 | Comparison with prior Sanskrit segmentation work | ⏭️ | — | [paper §2](paper/panini-neuro-symbolic-ai.md) |
-| Record the 0.9 result in protocol §11.7 | ⏭️ | — | [protocol §11.7](EXPERIMENT_PROTOCOL.md#117-frozen-settings-for-the-sandhi-pretraining-test-run-amendment-09) |
+| Record the 0.9 result in protocol §11.7 | ✅ | — | [protocol §11.7](EXPERIMENT_PROTOCOL.md#117-frozen-settings-for-the-sandhi-pretraining-test-run-amendment-09) |
 
 **Release gates** ([protocol §18](EXPERIMENT_PROTOCOL.md#18-test-ladder)):
 
@@ -78,7 +86,7 @@ The first paper's claim rests on sandhi splitting
 
 | Step | Status | Notes |
 | --- | --- | --- |
-| 1. Build P-A and P-B with the audit | ✅ | [corpus audit](../reports/pretraining-v1/corpus_audit.json), [texts](../reports/pretraining-v1/CORPUS_TEXTS.md); issue #61 can close |
+| 1. Build P-A and P-B with the audit | ✅ | [corpus audit](../reports/pretraining-v1/corpus_audit.json), [texts](../reports/pretraining-v1/CORPUS_TEXTS.md); issue #61 closed |
 | 2. Timing pilot | ✅ | [pilot](../reports/pretraining-v1/pilot_S_1000_steps.json) |
 | 3. Pretrain size S on P-A | ✅ | Three seeds |
 | 4. H-P1 and H-P2 on dev | ✅ | [dev results](../reports/pretraining-v1/DEV_RESULTS.md) |
@@ -114,16 +122,16 @@ The first paper's claim rests on sandhi splitting
 | Review app design | ✅ | [design](REVIEW_APP_DESIGN.md) |
 | Stage 0 pilot, round pilot-1 | 🔄 0.10 | Extended: no valid hand-ins by 1 December, so re-opened with the same items and criteria; closes 8 January 2027; results PR opens automatically |
 | Decisions for stage 1: audience, contribution licence, hosting, name | ⏸️ | Project owner ([design §10](REVIEW_APP_DESIGN.md#10-decisions-needed)) |
-| Stage 1: hosted app | 🕓 | Only if the pilot meets its criteria |
+| Stage 1: hosted app | 🕓 | Only if the pilot meets its criteria. It now also carries the sealed gold track ([design §7](REVIEW_APP_DESIGN.md#7-protecting-the-evaluation-data)) |
 | Stage 2: route items by model confidence | 🕓 | After stage 1 |
 
 ## Housekeeping
 
 | Item | Status | Notes |
 | --- | --- | --- |
-| Record the rebuild command for the SLP1 silver data (0.6) | ⏭️ | Never written down ([data map](../data/README.md)) |
-| Update stale status lines in the pretraining plan and the RLCD specifications | ⏭️ | They predate the 0.9 run and the adoption of 0.7 |
-| Review open issues from January | ✅ | Closed on 2026-11-25: #33, #52 and #58 as done by current code; #30 to #32 as superseded. #61 (pretraining step 1) is done and can be closed too |
+| Record the rebuild command for the SLP1 silver data (0.6) | ✅ | In the [data map](../data/README.md#rebuilding-the-slp1-silver-data); a rebuild on 2026-12-09 was byte-identical |
+| Update stale status lines in the pretraining plan and the RLCD specifications | ✅ | Updated 2026-12-09 for the 0.9 run, size M and the adoption of 0.7 |
+| Review open issues from January | ✅ | Closed on 2026-11-25: #33, #52 and #58 as done by current code; #30 to #32 as superseded. #61 (pretraining step 1) closes with the December housekeeping |
 | Report Vidyut's declension of feminine stems upstream | ⏸️ | Project owner's approval before contacting upstream |
 
 The protocol's original work queue (§20, August 2026) is kept as a record;

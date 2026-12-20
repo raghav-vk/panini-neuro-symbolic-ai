@@ -4,15 +4,23 @@
 **Core Components:** Tiny Byte/SLP1 Transformer (`S-PA`) + Calibrated RLCD Decision Engine + `Vidyut` Paninian Compiler  
 **Target Hardware:** Consumer Silicon (Apple M-Series MPS / Single Consumer CUDA GPU / CPU)
 
-> **Status:** Draft design, not adopted; no results. Only the pretraining
+> **Status:** Draft design, not adopted; no results when written. Only the pretraining
 > metrics in section 3.1 are measured (`reports/pretraining-v1/pretrain_S_PA_seed11.json`).
 > Every other probability, latency and memory figure is illustrative or a
-> target. Reviewed in `docs/RLCD_TRANSITION_PLAN.md` (draft amendment 0.7),
+> target. Reviewed in `docs/RLCD_TRANSITION_PLAN.md` (amendment 0.7, adopted 2026-11-14),
 > which lists the known gaps: Vidyut needs a constraint layer to reject
 > invalid ASTs, the encoder has never seen English, and the joint AST
 > confidence used by the gate is not yet defined. RLCD follows Jev (Guo et
 > al., arXiv:2609.29429, 2026); Jev's training is not published, so the
 > training here is this project's own design.
+>
+> **Since this was written (updated 2026-12-09).** Measured results now
+> exist for RLCD stages 1 to 3 (protocol sections 11.5 and 11.6): calibration
+> and abstention on sandhi, the constraint layer, and a DCS morphology tagger
+> with a joint word confidence (J4) tested once on held-out chapters. The
+> encoder for later work is size M (19.3M parameters,
+> `reports/pretraining-v1/DEV_RESULTS.md` section 4), not the 4.94M size S
+> described here. The English side is still unbuilt.
 
 ---
 
@@ -201,7 +209,7 @@ panini-neuro-symbolic-ai/
 │   ├── architecture/PANINIAN_ENGINE_ARCHITECTURE.md
 │   ├── architecture/rlcd_decision_schema_specification.md
 │   ├── architecture/unified_neuro_symbolic_architecture_specification.md  <-- This specification
-│   └── RLCD_TRANSITION_PLAN.md              <-- Review and staged plan (draft amendment 0.7)
+│   └── RLCD_TRANSITION_PLAN.md              <-- Review and staged plan (amendment 0.7, adopted 2026-11-14)
 ├── data/
 │   ├── processed/pretrain-v1/               <-- SLP1 byte corpora (P-A.jsonl, dev_sentences.jsonl)
 │   ├── rules/development_sandhi.jsonl       <-- Phonetic perturbation rules
