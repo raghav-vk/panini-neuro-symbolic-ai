@@ -1,6 +1,6 @@
 # Experimental Protocol: Proof-Carrying External Vowel-Sandhi Splitting
 
-**Protocol version:** 0.9 (amendments of 2026-10-23/24: right-word holdout, section 9.5; silver-data rules and ranker settings, sections 11.1 and 11.2; pretraining plan, section 11.3. Amendment of 2026-10-30: SLP1 as the internal transliteration, section 11.4. Amendments of 2026-11-14: RLCD transition plan, section 11.5; frozen stage 3 test settings, section 11.6; frozen sandhi pretraining test settings, section 11.7)
+**Protocol version:** 0.9 (amendments of 2026-10-23/24: right-word holdout, section 9.5; silver-data rules and ranker settings, sections 11.1 and 11.2; pretraining plan, section 11.3. Amendment of 2026-10-30: SLP1 as the internal transliteration, section 11.4. Amendments of 2026-11-14: RLCD transition plan, section 11.5; frozen stage 3 test settings, section 11.6; frozen sandhi pretraining test settings, section 11.7. Amendment 0.11 of 2026-12-09: data-efficiency curves and ablations on dev, section 11.8)
 **Status:** Planned independent-corpus study; development smoke run separately frozen
 **Primary task:** Rank rule-licensed analyses of one external vowel-sandhi boundary
 **Compute target:** CPU or one modest consumer GPU
@@ -678,6 +678,21 @@ text is `docs/DATA_EFFICIENCY_ABLATION_PLAN.md`, and the runner is
   constraint" needs baseline B3 and is deferred.
 - **Expectations E1 to E6.** Stated in advance, with sign and interval rules.
   All are reported, whatever the outcome.
+
+**Result (2026-12-09, one run of all 260 conditions, merge commit f7e6d73).**
+`reports/data-efficiency-v1/DEV_RESULTS.md`. Dev only.
+- **E1 met.** R-KN with 1,000 labels against R-K with all 9,066: +0.046
+  [+0.026, +0.068]. With 250 labels, R-KN already reaches 0.942.
+- **E2 not met.** The word score's gain is about 0.05 at every size.
+- **E3 met.** The Transformer trails R-K at every size, from −0.423 (250)
+  to −0.015 (9,066).
+- **E4 not met.** Removing or randomising rule identifiers changes top-1
+  by at most 0.002 for either ranker. H4 is not supported on dev.
+- **E5 not met.** Without context, the Transformer gains +0.006.
+- **E6 not met.** Random-split training raises R-K (+0.016), but lowers the
+  Transformer at matched size (−0.013).
+- **Largest ablation.** Removing the training-count features from R-KN costs
+  0.042.
 
 ## 12. Baselines
 

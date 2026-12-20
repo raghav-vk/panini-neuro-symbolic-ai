@@ -62,7 +62,8 @@ The first paper's claim rests on sandhi splitting
 | Gold set: extractor, enumerator, sampler (630 items, sealed) | ⏭️ | The rule freeze, for the candidates | [gold-set plan §10](GOLD_SET_PLAN.md#10-order-of-work) |
 | Gold set: pilot, main pass, adjudication | ⏸️ | The stage 1 app with the sealed gold track; the grammarian | [gold-set plan §7](GOLD_SET_PLAN.md#7-reviewers-the-sealed-gold-track) |
 | Phase 2: inflected left words | 🕓 | A morphological generator; the gold set covers it | #64, [protocol §9.5](EXPERIMENT_PROTOCOL.md#95-right-word-holdout-amendment-02) |
-| Data-efficiency curves and ablations of paper §10.2 and §10.3 | 🔄 pre-registered (0.11), dev only | Merge of the plan, then about three hours of CPU; B3 (no hard constraint) deferred | [plan](DATA_EFFICIENCY_ABLATION_PLAN.md) |
+| Data-efficiency curves and ablations of paper §10.2 and §10.3 | ✅ 0.11, dev only | R-KN with 250 labels beats R-K with 9,066; rule IDs add nothing to ranking (H4 not supported). Gold set to replicate; B3 (no hard constraint) deferred | [results](../reports/data-efficiency-v1/DEV_RESULTS.md) |
+| Baseline B3: unconstrained generator, for the "no hard candidate constraint" ablation | 🕓 | Deferred by the project owner on 2026-12-09; needs its own pre-registration | [plan §1](DATA_EFFICIENCY_ABLATION_PLAN.md) |
 | Blinded expert evaluation of 200 outputs | 🕓 | Gold set and reviewers | [protocol §17](EXPERIMENT_PROTOCOL.md#17-expert-evaluation) |
 | Comparison with prior Sanskrit segmentation work | ⏭️ | — | [paper §2](paper/panini-neuro-symbolic-ai.md) |
 | Record the 0.9 result in protocol §11.7 | ✅ | — | [protocol §11.7](EXPERIMENT_PROTOCOL.md#117-frozen-settings-for-the-sandhi-pretraining-test-run-amendment-09) |

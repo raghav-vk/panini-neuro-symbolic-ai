@@ -38,6 +38,7 @@ anything. The table marks which is which.
 | [0.8](#08-frozen-test-of-the-morphological-tagger) | 14 Nov | Do the stage 3 tagger findings hold on unseen texts? | Pretraining helps (+0.061); beating the kosha does not hold | Test |
 | [0.9](#09-frozen-test-of-sandhi-pretraining) | 14 to 23 Nov | Do the pretraining findings hold on the sandhi test set? | Neural + kosha helps (+0.018); neural alone does not replace the kosha | Test |
 | [0.10](#010-community-review-pilot) | 23 Nov to 8 Jan | Can a wider group of readers check data reliably? | Round open until 8 January 2027, 23:59 UTC (extended from 1 December) | Pilot |
+| [0.11](#011-data-efficiency-and-ablations) | 9 Dec | How many labels does each ranker need, and which inputs carry the signal? | Pretrained score + kosha with 250 labels beats the kosha ranker with 9,066; rule identifiers add nothing to ranking | Dev |
 
 ## 0.1 Base Protocol and Development Run
 
@@ -232,3 +233,23 @@ before formal adoption, and the protocol says so.
   to invite more reviewers.
 - **Results.** Due after the round closes on 8 January 2027, 23:59 UTC, in
   `reports/review-pilot/pilot-1/` (written automatically).
+
+## 0.11 Data Efficiency and Ablations
+
+- **Question.** How does each ranker scale with 250, 1,000, 5,000 and all
+  9,066 labelled examples? Which inputs carry the signal (rules, context,
+  training counts, the strict holdout)?
+  ([plan](DATA_EFFICIENCY_ABLATION_PLAN.md), protocol section 11.8.)
+- **Built.** `scripts/run_data_efficiency.py`: 260 conditions, hash-checked,
+  never reading test. Before any new run, it reproduces two recorded dev
+  results.
+- **Results (dev, one run, descriptive).**
+  [reports/data-efficiency-v1](../reports/data-efficiency-v1/DEV_RESULTS.md):
+  - R-KN reaches 0.942 with 250 labels, against R-K's 0.903 with all 9,066
+    (E1 met);
+  - the from-scratch Transformer needs about 5,000 labels to come near
+    (E3 met);
+  - rule identifiers and context add nothing to ranking (E4 and E5 not
+    met; H4 not supported);
+  - removing training counts costs R-KN 0.042.
+- **Next.** The gold set replicates the claims. Baseline B3 is deferred.
