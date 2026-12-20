@@ -10,7 +10,7 @@ records name these paths; the suffixes count generations, not versions.
 | Folder | Holds | Version |
 | --- | --- | --- |
 | [gold/](gold/) | Gold-set inputs: the rule-independent vowel-sandhi table (draft, for the grammarian) and, once made, the rule freeze record. Items themselves stay sealed in `processed/gold-v1/` | 2026-12-11 |
-| [rules/](rules/) | Draft typed sandhi rules and negative checks (SLP1) | 0.1; 18 rules in 0.3; SLP1 in 0.6 |
+| [rules/](rules/) | Draft typed sandhi rules and negative checks (SLP1). `development_sandhi.jsonl` (18 rules) is frozen; `development_sandhi_v2.jsonl` adds 13 drafts for the gold set ([coverage](../reports/rules-v2/COVERAGE.md)) | 0.1; 18 rules in 0.3; SLP1 in 0.6; v2 (31 rules) on 2026-12-11 |
 | [sources/](sources/README.md) | The 148-record all-sandhi sūtra source corpus | 0.1 |
 | [schemas/](schemas/) | JSON schemas: sandhi rules and sūtra sources (0.1), RLCD clauses (0.7) | 0.1, 0.7 |
 | [rlcd/](rlcd/) | Root, stem and frame tables, clause fixtures, provisional acceptance | 0.7 |
